@@ -47,10 +47,10 @@
       "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]
     },
     {
-      "name": "AI Lift Plan",
-      "short_name": "AI Plan",
-      "description": "Generate a lift plan with AI",
-      "url": "/ai-lift-plan.html",
+      "name": "JMR LiftPro",
+      "short_name": "LiftPro",
+      "description": "Prepare a lift plan — crane check, rigging and a PDF pack",
+      "url": "/liftpro.html",
       "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]
     },
     {

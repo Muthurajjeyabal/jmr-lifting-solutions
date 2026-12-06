@@ -8,7 +8,7 @@
    - Third-party (Uploadcare, Formspree, GA, GSAP CDN) → network only, never cached
 */
 
-const VERSION = 'jmr-v14-liftpro';
+const VERSION = 'jmr-v15-liftpro-page';
 const SHELL_CACHE = `jmr-shell-${VERSION}`;
 const RUNTIME_CACHE = `jmr-runtime-${VERSION}`;
 const FONT_CACHE = `jmr-fonts-${VERSION}`;
@@ -19,6 +19,7 @@ const SHELL_ASSETS = [
   '/services.html',
   '/tools.html',
   '/ai-lift-plan.html',
+  '/liftpro.html',
   '/company.html',
   '/contact.html',
   '/crane-lift-plan.html',
