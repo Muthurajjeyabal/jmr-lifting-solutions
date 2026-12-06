@@ -1518,7 +1518,7 @@ ul, ol { list-style: none; }
 .contact-list a { color: var(--spectral); }
 .contact-list a:hover { color: var(--accent); }
 
-/* AI Lift Plan value props */
+/* JMR LiftPro value props */
 .valueprop-grid {
   display: grid;
   gap: 24px;
@@ -2418,7 +2418,7 @@ button[data-fs-submit-btn][disabled] span::after {
 }
 
 /* ============================================================
-   STATUS BADGES + BETA CALLOUT (AI Lift Plan page)
+   STATUS BADGES + CALLOUT (JMR LiftPro page)
    ============================================================ */
 .status-badge {
   display: inline-flex;
@@ -2597,5 +2597,44 @@ button[aria-busy="true"] {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+
+/* JMR LiftPro product page */
+.page-hero__actions {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+.page-hero__price {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--spectral-2);
+  margin: 0;
+}
+.section-note {
+  max-width: 820px;
+  margin-top: 40px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--spectral-2);
+}
+.cta-banner__links {
+  margin-top: 20px;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+  align-items: center;
+}
+@media (max-width: 600px) {
+  .ai-col__list li { flex-wrap: wrap; }
+  .ai-col__list li span {
+    margin-left: 40px;
+    flex-basis: calc(100% - 40px);
   }
 }
