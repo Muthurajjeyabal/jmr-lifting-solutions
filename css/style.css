@@ -1226,7 +1226,7 @@ ul, ol { list-style: none; }
 }
 .tool-card:hover .tool-card__open { gap: 12px; }
 
-/* Featured tool (LiftPlan AI) */
+/* Featured tool (JMR LiftPro) */
 .tool-featured {
   background: linear-gradient(135deg, #1a1a1e 0%, #0f0f11 100%);
   border: 1px solid rgba(255, 106, 26, 0.25);
@@ -1279,6 +1279,89 @@ ul, ol { list-style: none; }
   color: var(--spectral-2);
   letter-spacing: 1px;
 }
+.tool-featured__points {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+.tool-featured__points li {
+  position: relative;
+  padding: 8px 0 8px 16px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--spectral-2);
+  border-bottom: 1px solid var(--line);
+}
+.tool-featured__points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.05em;
+  width: 8px;
+  height: 1px;
+  background: var(--accent);
+}
+.tool-featured__price {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--spectral);
+  margin: 0 0 20px;
+}
+.tool-featured__note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--spectral-3);
+  margin: 16px 0 12px;
+  max-width: 36em;
+}
+.tool-featured__links {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--spectral-3);
+  margin: 0;
+}
+.tool-featured__links a {
+  color: var(--spectral-3);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tool-featured__links a:hover { color: var(--accent); }
+.tool-featured__shot {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 280px;
+  position: relative;
+  z-index: 1;
+}
+.tool-featured__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 28px 80px -28px rgba(0, 0, 0, 0.85);
+  background: #0B1117;
+}
+@media (min-width: 900px) {
+  .tool-featured__shot { max-width: 340px; margin: 0 auto; }
+}
+.pro-tag {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.pro-keep { white-space: nowrap; }
 
 /* Industries chip grid */
 .industry-grid {

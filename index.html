@@ -999,6 +999,183 @@
 }
 </style>
 
+
+<!-- ========================================================== -->
+<!-- 6. JMR LIFTPRO -->
+<!-- ========================================================== -->
+<section class="liftpro" id="liftpro">
+  <div class="liftpro__inner">
+    <div class="liftpro__copy">
+      <div class="liftpro__meta">
+        <span class="dot"></span>
+        <span class="tag">Preparation tool</span>
+      </div>
+      <h2 class="liftpro__title">JMR LiftPro</h2>
+      <p class="liftpro__tagline">Everything your lifting department needs, in one app.</p>
+      <ul class="liftpro__features">
+        <li>Lift plans with a crane capacity check — SWL and utilisation</li>
+        <li>Rigging calculations — sling angle and WLL</li>
+        <li>Risk assessment &amp; RAMS <span class="liftpro__pro">Pro</span></li>
+        <li>Add crane and rigging certificates — see which are due within 30 days, <span class="liftpro__keep">or expired <span class="liftpro__pro">Pro</span></span></li>
+        <li>PDF reports</li>
+      </ul>
+      <p class="liftpro__price">Free to use; Pro US$49/year (₹1,999/year in India)</p>
+      <a class="btn btn--primary" href="https://liftplan.jmrlifting.com/" target="_blank" rel="noopener">Open JMR LiftPro</a>
+      <p class="liftpro__note">JMR LiftPro prepares lift plans. Every plan still needs review and approval by the Appointed Person.</p>
+      <p class="liftpro__links">
+        <a href="https://liftplan.jmrlifting.com/terms.html" target="_blank" rel="noopener">Terms</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://liftplan.jmrlifting.com/privacy.html" target="_blank" rel="noopener">Privacy</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://liftplan.jmrlifting.com/refund.html" target="_blank" rel="noopener">Refunds</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://liftplan.jmrlifting.com/contact.html" target="_blank" rel="noopener">Contact</a>
+      </p>
+    </div>
+    <figure class="liftpro__shot">
+      <img src="assets/images/jmr-liftpro-dashboard.webp" width="780" height="1688" alt="JMR LiftPro dashboard on a phone, showing lift plans, monthly activity and crane utilisation.">
+    </figure>
+  </div>
+</section>
+
+<style>
+.liftpro {
+  padding: 120px 60px 100px;
+  background: var(--ink-2);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 96px;
+}
+.liftpro__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.liftpro__meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  color: var(--accent);
+}
+.liftpro__meta .dot {
+  width: 6px;
+  height: 6px;
+  background: var(--accent);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.liftpro__title {
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5vw, 64px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  color: var(--spectral);
+  margin: 0 0 16px;
+}
+.liftpro__tagline {
+  font-family: var(--font-display);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--spectral-2);
+  max-width: 34em;
+  margin: 0 0 28px;
+}
+.liftpro__features {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+.liftpro__features li {
+  position: relative;
+  padding: 12px 0 12px 20px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--spectral-2);
+  letter-spacing: 0.01em;
+}
+.liftpro__features li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 1.15em;
+  width: 8px;
+  height: 1px;
+  background: var(--accent);
+}
+.liftpro__keep { white-space: nowrap; }
+.liftpro__pro {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  border: 1px solid var(--accent);
+  border-radius: 2px;
+  color: var(--accent);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+.liftpro__price {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--spectral);
+  margin: 0 0 24px;
+}
+.liftpro__note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--spectral-3);
+  max-width: 36em;
+  margin: 20px 0 16px;
+}
+.liftpro__links {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--spectral-3);
+  margin: 0;
+}
+.liftpro__links a {
+  color: var(--spectral-3);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.liftpro__links a:hover { color: var(--accent); }
+.liftpro__shot {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 320px;
+}
+.liftpro__shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  box-shadow: 0 28px 80px -28px rgba(0, 0, 0, 0.85);
+  background: #0B1117;
+}
+@media (min-width: 900px) {
+  .liftpro__inner {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 80px;
+  }
+  .liftpro__shot { max-width: 380px; margin: 0 48px 0 auto; } /* room for the WhatsApp button */
+}
+@media (max-width: 899px) {
+  .liftpro { padding: 80px 24px 96px; }
+  .liftpro__shot { max-width: 280px; }
+}
+</style>
+
 <!-- ========================================================== -->
 <!-- 7. THE PROCESS -->
 <!-- ========================================================== -->
@@ -1300,6 +1477,7 @@
       </div>
       <div>
         <div class="footer__col-title">Tools</div>
+        <a href="https://liftplan.jmrlifting.com/" target="_blank" rel="noopener">JMR LiftPro</a>
         <a href="tools.html">Digital Calculators</a>
         <a href="ai-lift-plan.html">AI Lift Plan Generator</a>
         <a href="lift-plan-template.html">Lift Plan Template</a>
