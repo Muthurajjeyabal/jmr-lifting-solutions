@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /quote-thank-you.html
 
 Sitemap: https://jmrlifting.com/sitemap.xml
