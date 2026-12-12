@@ -1,7 +1,7 @@
 {
   "name": "JMR Lifting Solutions & Engineering",
   "short_name": "JMR Lifting",
-  "description": "Engineered lift plans, method statements, and rigging design — signed by a LEEA Certified Appointed Person. BS 7121 / LOLER / ASME B30 compliant.",
+  "description": "Lift plans, rigging calculations and crane documents. Fixed quote after document review.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -40,10 +40,10 @@
   ],
   "shortcuts": [
     {
-      "name": "Request Lift Study",
-      "short_name": "Request",
-      "description": "Send a preliminary lift study request",
-      "url": "/contact.html",
+      "name": "Request a Quote",
+      "short_name": "Quote",
+      "description": "Request a fixed quote for a lift plan or calculation",
+      "url": "/quote.html",
       "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]
     },
     {

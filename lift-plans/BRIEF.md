@@ -20,9 +20,9 @@ Filename pattern: `LP-01-vessel-lift.pdf`, `LP-02-wind-nacelle.pdf`, etc.
 - Location (anonymized): "[LOCATION CONFIDENTIAL — AFRICA]"
 - Revision: "Rev 0 — SAMPLE"
 - Date: current date
-- Prepared by: "Muthuraj Jeyabal, LEEA Certified Appointed Person"
+- Prepared by: "Muthuraj Jeyabal, LEEA APLO (Appointed Person Lifting Operations)"
 - Reviewed by: "JMR Lifting Engineering"
-- Standards: "BS 7121 · LOLER 1998 · ASME B30"
+- Standards: "Prepared with reference to BS 7121 · LOLER 1998"
 - Footer: "SAMPLE DOCUMENT — For demonstration purposes. Actual project plans include site-specific data."
 
 ### Page 2 — Executive Summary / Scope
@@ -92,7 +92,7 @@ Filename pattern: `LP-01-vessel-lift.pdf`, `LP-02-wind-nacelle.pdf`, etc.
 - De-rigging
 
 ### Page 11 — Roles & Responsibilities
-- Appointed Person: Muthuraj Jeyabal — LEEA certified, overall responsibility
+- Appointed Person: Muthuraj Jeyabal — LEEA APLO, overall responsibility
 - Lift Supervisor: [TBD]
 - Crane Operator: [certified]
 - Slinger/Signaller: [certified]
