@@ -34,6 +34,7 @@ AUTHOR = {'name': 'Muthuraj Jeyabal',
                      'LEEA Accredited APLO Training – Successfully Completed',
                      'Lifting Operations & Rigging Knowledge',
                      'Oil & Gas Offshore Project Experience',
+                     'Supervising & Coordinating Heavy Lifts',
                      'Offshore Pedestal Crane Operator']}
 
 def author_line(name):
