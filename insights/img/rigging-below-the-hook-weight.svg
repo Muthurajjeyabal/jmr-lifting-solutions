@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Diagram of a crane hook with hook block, shackles, slings and spreader beam above a load, with a bracket marking everything below the hook">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#131315"/><stop offset="1" stop-color="#0a0a0b"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff6a1a"/></marker>
+<marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="rgba(241,239,233,0.55)"/></marker>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/><rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="0" y="0" width="1200" height="6" fill="#ff6a1a"/>
+<g font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" fill="#f1efe9">
+<text x="48" y="52" font-size="15" letter-spacing="3" fill="#ff6a1a">BELOW-THE-HOOK WEIGHT</text>
+
+<g fill="none" stroke="#f1efe9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<line x1="320" y1="-20" x2="420" y2="82" stroke-width="9" stroke="rgba(241,239,233,0.55)"/>
+<circle cx="420" cy="86" r="11"/>
+<line x1="420" y1="97" x2="420" y2="150"/>
+<rect x="398" y="150" width="44" height="46" rx="5" fill="rgba(255,255,255,0.06)"/>
+<path d="M420 196v14"/><ellipse cx="420" cy="222" rx="8" ry="11" stroke="#ff6a1a"/>
+<line x1="420" y1="233" x2="296" y2="318"/><line x1="420" y1="233" x2="544" y2="318"/>
+<rect x="280" y="318" width="280" height="16" rx="3" fill="rgba(255,255,255,0.08)" stroke="#ff6a1a"/>
+<line x1="304" y1="334" x2="304" y2="440"/><line x1="536" y1="334" x2="536" y2="440"/>
+<ellipse cx="304" cy="346" rx="6" ry="9" stroke="#ff6a1a"/><ellipse cx="536" cy="346" rx="6" ry="9" stroke="#ff6a1a"/>
+<rect x="230" y="440" width="380" height="112" rx="6" fill="rgba(255,106,26,0.10)"/>
+<line x1="150" y1="552" x2="700" y2="552" stroke="rgba(241,239,233,0.55)" stroke-width="2"/>
+<path d="M668 120 q22 0 22 22 v308 q0 22 -22 22" stroke="#ff6a1a" stroke-width="3"/>
+</g>
+<text x="420" y="505" font-size="20" text-anchor="middle" fill="#f1efe9">LOAD</text>
+<g font-size="16">
+<text x="720" y="150" fill="#ff6a1a" font-size="15" letter-spacing="2">BELOW THE HOOK</text>
+<text x="720" y="196">• Hook block / headache ball</text>
+<text x="720" y="236">• Shackles and hooks</text>
+<text x="720" y="276">• Sling legs</text>
+<text x="720" y="316">• Spreader or lifting beam</text>
+<text x="720" y="356">• The load itself</text>
+</g>
+<line x1="720" y1="386" x2="1150" y2="386" stroke="rgba(241,239,233,0.55)" stroke-dasharray="4 6"/>
+<text x="720" y="424" font-size="16" fill="#ff6a1a">Crane hook load</text>
+<text x="720" y="452" font-size="16">= load + everything below the hook</text>
+<text x="720" y="496" font-size="14" fill="rgba(241,239,233,0.55)">Then check each item against its own WLL.</text>
+
+<text x="1152" y="602" font-size="13" letter-spacing="2" text-anchor="end" fill="rgba(241,239,233,0.55)">JMR LIFTING SOLUTIONS &amp; ENGINEERING · ILLUSTRATION</text>
+</g></svg>
