@@ -29,12 +29,12 @@ AUTHOR = {'name': 'Muthuraj Jeyabal',
           'role': 'Founder – JMR Lifting Solutions',
           'job_title_ld': 'Founder, JMR Lifting Solutions',
           'credential': 'Appointed Person for Lifting Operations (APLO) – LEEA Accredited Training',
-          'headline': 'Senior Offshore Crane Operator | Appointed Person for Lifting Operations (APLO) – LEEA Accredited Training',
+          'headline': 'Appointed Person for Lifting Operations (APLO) – LEEA Accredited Training',
           'points': ['20+ Years of Crane Operations & Lifting Industry Experience',
-                     'Offshore Pedestal Crane Operations',
                      'LEEA Accredited APLO Training – Successfully Completed',
                      'Lifting Operations & Rigging Knowledge',
-                     'Oil & Gas Offshore Project Experience']}
+                     'Oil & Gas Offshore Project Experience',
+                     'Offshore Pedestal Crane Operator']}
 
 def author_line(name):
     """'Muthuraj Jeyabal, Founder – JMR Lifting Solutions' (the role is only added for the founder)."""
