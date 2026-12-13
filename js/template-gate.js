@@ -1,0 +1,152 @@
+/* JMR Lifting — template download gate (lift-plan-template.html)
+   Visitors give name + email (+ optional company) and consent before the
+   template download buttons are revealed. Details go to the existing
+   Formspree form xblkaqzy. The device remembers the sign-up in localStorage. */
+(function () {
+  'use strict';
+  var KEY = 'jmr_template_access';
+  var root = document.documentElement;
+  var form = document.getElementById('tgForm');
+  var gate = document.getElementById('template-gate');
+  var done = document.getElementById('tgDone');
+  if (!form || !gate) return;
+
+  var cards = Array.prototype.slice.call(document.querySelectorAll('a.tg-dl'));
+
+  function remembered() {
+    try { var v = JSON.parse(localStorage.getItem(KEY) || 'null'); return !!(v && v.email); } catch (e) { return false; }
+  }
+  function remember(email) {
+    try { localStorage.setItem(KEY, JSON.stringify({ email: email, at: new Date().toISOString() })); } catch (e) { /* private mode */ }
+  }
+  function unlock() {
+    cards.forEach(function (a) {
+      var file = a.getAttribute('data-file');
+      var name = a.getAttribute('data-name') || '';
+      a.setAttribute('href', file);
+      if (/\.docx$/i.test(name)) { a.setAttribute('download', name); }
+      else { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); }
+    });
+    root.classList.remove('tg-locked');
+  }
+  function startDownload(file, name) {
+    if (!file) return;
+    var a = document.createElement('a');
+    a.href = file;
+    if (/\.docx$/i.test(name)) a.setAttribute('download', name);
+    else { a.target = '_blank'; a.rel = 'noopener'; }
+    a.style.display = 'none';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { a.remove(); }, 1000);
+    if (window.gtag) gtag('event', 'file_download', { file_name: name, file_extension: (name.split('.').pop() || '') });
+  }
+
+  // Which template did the visitor come for? tools.html links to #simple, #method-statement, #offshore.
+  var hashMap = { '#simple': 'JMR-Simple-Routine-Lift-Plan-v1', '#method-statement': 'JMR-Lifting-Method-Statement-v1', '#offshore': 'JMR-Offshore-Routine-Lift-Plan-v1' };
+  var wanted = hashMap[location.hash] || 'JMR-Lift-Plan-Template-v1';
+  var tplField = document.getElementById('tgTemplate');
+  if (tplField) tplField.value = wanted;
+
+  if (remembered()) {
+    unlock();
+    gate.hidden = true;
+  } else {
+    root.classList.add('tg-locked');
+  }
+
+  // After unlock, card clicks download normally (href restored). Track nothing extra here.
+
+  function setErr(input, errId, msg) {
+    var el = document.getElementById(errId);
+    if (msg) {
+      input.setAttribute('aria-invalid', 'true');
+      if (el) { el.textContent = msg; el.classList.add('is-visible'); }
+    } else {
+      input.removeAttribute('aria-invalid');
+      if (el) { el.textContent = ''; el.classList.remove('is-visible'); }
+    }
+  }
+  var nameI = document.getElementById('tg-name');
+  var emailI = document.getElementById('tg-email');
+  var consentI = document.getElementById('tg-consent');
+  var consentWrap = document.getElementById('tgConsentWrap');
+  var formError = document.getElementById('tgFormError');
+  var btn = document.getElementById('tgSubmit');
+  var btnLabel = btn ? btn.textContent : '';
+
+  function validate() {
+    var ok = true, first = null;
+    var n = (nameI.value || '').trim();
+    var e = (emailI.value || '').trim();
+    setErr(nameI, 'tg-name-err', n ? '' : 'Please enter your name.');
+    if (!n) { ok = false; first = first || nameI; }
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+    setErr(emailI, 'tg-email-err', emailOk ? '' : (e ? 'Enter a valid email address.' : 'Please enter your email.'));
+    if (!emailOk) { ok = false; first = first || emailI; }
+    var cErr = document.getElementById('tg-consent-err');
+    if (!consentI.checked) {
+      ok = false; first = first || consentI;
+      consentWrap.classList.add('is-invalid');
+      if (cErr) { cErr.textContent = 'Please tick the box to continue.'; cErr.classList.add('is-visible'); }
+    } else {
+      consentWrap.classList.remove('is-invalid');
+      if (cErr) { cErr.textContent = ''; cErr.classList.remove('is-visible'); }
+    }
+    if (first) { first.focus({ preventScroll: true }); first.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    return ok;
+  }
+  [nameI, emailI, consentI].forEach(function (i) {
+    i.addEventListener('input', function () { validate_clear(i); });
+    i.addEventListener('change', function () { validate_clear(i); });
+  });
+  function validate_clear(i) {
+    if (i === consentI) { if (i.checked) { consentWrap.classList.remove('is-invalid'); var c = document.getElementById('tg-consent-err'); if (c) { c.textContent = ''; c.classList.remove('is-visible'); } } return; }
+    if ((i.value || '').trim()) setErr(i, i === nameI ? 'tg-name-err' : 'tg-email-err', '');
+  }
+
+  function success(email) {
+    remember(email);
+    unlock();
+    gate.hidden = true;
+    if (done) { done.hidden = false; done.setAttribute('tabindex', '-1'); }
+    var target = hashMap[location.hash] ? document.querySelector(location.hash) : (done || gate);
+    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    // Start the download of the template the visitor came for (Word file).
+    if (wanted) startDownload('lift-plans/templates/' + wanted + '.docx', wanted + '.docx');
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (formError) formError.classList.remove('is-visible');
+    var hp = form.querySelector('[name="_gotcha"]');
+    var email = (emailI.value || '').trim();
+    if (hp && hp.value) { success(email || 'bot'); return; }
+    if (!validate()) {
+      if (window.gtag) gtag('event', 'form_validation_error', { form: 'template_download' });
+      return;
+    }
+    var subj = document.getElementById('tgSubject');
+    if (subj) subj.value = 'Template download \u2013 ' + (nameI.value || '').trim();
+    btn.disabled = true; btn.textContent = 'Sending\u2026';
+    var fd = new FormData(form);
+    fetch(form.action, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
+      .then(function (res) {
+        if (!res.ok) throw new Error('Formspree ' + res.status);
+        if (window.gtag) {
+          gtag('event', 'generate_lead', { value: 1, form_id: 'template_download', template: tplField ? tplField.value : '' });
+          gtag('event', 'template_download', { template: tplField ? tplField.value : '', page_path: location.pathname });
+        }
+        success(email);
+      })
+      .catch(function () {
+        if (formError) formError.classList.add('is-visible');
+        btn.disabled = false; btn.textContent = btnLabel;
+      });
+  });
+
+  // Keyboard: cards are anchors without href until unlocked
+  cards.forEach(function (a) {
+    a.addEventListener('keydown', function (e) { if (e.key === 'Enter' && a.getAttribute('href')) { /* default */ } });
+  });
+})();

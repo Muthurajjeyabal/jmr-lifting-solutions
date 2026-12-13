@@ -8,7 +8,7 @@
    - Third-party (Uploadcare, Formspree, GA, GSAP CDN) → network only, never cached
 */
 
-const VERSION = 'jmr-v22-linkedin';
+const VERSION = 'jmr-v23-template-gate';
 const SHELL_CACHE = `jmr-shell-${VERSION}`;
 const RUNTIME_CACHE = `jmr-runtime-${VERSION}`;
 const FONT_CACHE = `jmr-fonts-${VERSION}`;
@@ -104,6 +104,12 @@ self.addEventListener('fetch', event => {
 
   // HTML navigations → network-first
   if (req.mode === 'navigate' || (req.headers.get('accept') || '').includes('text/html')) {
+    event.respondWith(networkFirst(req, RUNTIME_CACHE));
+    return;
+  }
+
+  // Template files (PDF/DOCX) → network-first, so a regenerated template is never served stale
+  if (url.pathname.indexOf('/lift-plans/templates/') === 0) {
     event.respondWith(networkFirst(req, RUNTIME_CACHE));
     return;
   }
