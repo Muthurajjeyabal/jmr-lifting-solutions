@@ -8,7 +8,7 @@
    - Third-party (Uploadcare, Formspree, GA, GSAP CDN) → network only, never cached
 */
 
-const VERSION = 'jmr-v23-template-gate';
+const VERSION = 'jmr-v24-gate-fix';
 const SHELL_CACHE = `jmr-shell-${VERSION}`;
 const RUNTIME_CACHE = `jmr-runtime-${VERSION}`;
 const FONT_CACHE = `jmr-fonts-${VERSION}`;
@@ -122,7 +122,9 @@ self.addEventListener('fetch', event => {
 async function networkFirst(req, cacheName) {
   const cache = await caches.open(cacheName);
   try {
-    const fresh = await fetch(req);
+    // Revalidate with the server (ETag) so the browser HTTP cache (GitHub Pages max-age=600)
+    // cannot hand back an older page or template file.
+    const fresh = await fetch(req.url, { cache: 'no-cache', credentials: 'same-origin' });
     if (fresh && fresh.ok) cache.put(req, fresh.clone());
     return fresh;
   } catch (err) {

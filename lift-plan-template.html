@@ -61,7 +61,7 @@
       "mainEntity": [
         {"@type":"Question","name":"Is this a real lift plan I can use on site?","acceptedAnswer":{"@type":"Answer","text":"No. This is a blank document structure. It does not authorise a lifting operation. A lift plan must be prepared and signed by a competent Appointed Person for the specific load, crane, rigging and site."}},
         {"@type":"Question","name":"Which standards is the template aligned to?","acceptedAnswer":{"@type":"Answer","text":"The section order follows the engineering content expected under BS 7121, LOLER 1998 and ASME B30, with space for DNV-ST-N001 where the lift is offshore."}},
-        {"@type":"Question","name":"Do I need to create an account?","acceptedAnswer":{"@type":"Answer","text":"No. Download the Word file or the PDF directly. No login."}},
+        {"@type":"Question","name":"Do I need to create an account?","acceptedAnswer":{"@type":"Answer","text":"No account needed. Enter your name and email and the Word and PDF files unlock instantly."}},
         {"@type":"Question","name":"Can JMR prepare a lift plan for my lift?","acceptedAnswer":{"@type":"Answer","text":"Yes, as a paid service on a fixed quote after JMR reviews your documents. You can start with a free 15-minute technical discussion or a free initial scope assessment. The plan is reviewed and approved by your own Appointed Person."}}
       ]
     },
@@ -155,6 +155,29 @@
   html.tg-locked .tg-locked-note { display: block; }
   .tg-locked-note a { color: #ff6a1a; }
   @media (max-width: 720px) { .tg-row { grid-template-columns: 1fr; } .tg-submit { align-self: stretch; } .tg-gate { padding: 22px 16px; } }
+
+  /* Gate fix (Dec 2026): show the download cards while locked; tapping one opens the form */
+  html.tg-locked .dl-grid { display: grid; }
+  html.tg-locked .tg-dl { border-style: dashed; }
+  html.tg-locked .tg-dl .dl-card__cta::before { content: "🔒 "; }
+  .tg-hero-cta { margin: 24px 0 0; }
+  .tg-hero-btn { display: inline-block; text-decoration: none; }
+  html:not(.tg-locked) .tg-hero-cta { display: none; }
+  .tg-hint-unlock { margin: 0 0 14px; padding: 12px 14px; border-left: 3px solid #ff6a1a; background: rgba(255,106,26,0.12); font-size: 14px; line-height: 1.5; color: #f5f4ef; }
+  .tg-hint-unlock[hidden] { display: none; }
+  .tg-locked-note { padding: 12px 14px; border: 1px dashed rgba(255,106,26,0.45); border-radius: 8px; }
+  .tg-gate { scroll-margin-top: 90px; }
+  .tg-done { scroll-margin-top: 90px; }
+  .dl-grid.tg-highlight .dl-card { border-color: #ff6a1a; box-shadow: 0 0 0 2px rgba(255,106,26,0.35); }
+
+  /* Owner design: cards visible, buttons greyed + locked until the form is submitted */
+  html.tg-locked .tg-dl { border-style: solid; border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.015); }
+  html.tg-locked .tg-dl:hover { transform: none; border-color: rgba(255,255,255,0.18); }
+  html.tg-locked .tg-dl .dl-card__fmt { color: rgba(234,231,224,0.45); }
+  html.tg-locked .tg-dl .dl-card__name { color: rgba(234,231,224,0.6); }
+  html.tg-locked .tg-dl .dl-card__cta { display: inline-block; align-self: flex-start; margin-top: 10px; padding: 10px 16px; border-radius: 999px; background: rgba(255,255,255,0.08); color: rgba(234,231,224,0.6); border: 1px solid rgba(255,255,255,0.14); cursor: pointer; }
+  html.tg-locked .tg-dl .dl-card__cta::before { content: none; }
+  html:not(.tg-locked) .tg-dl .dl-card__cta { display: inline-block; align-self: flex-start; margin-top: 10px; padding: 10px 16px; border-radius: 999px; background: #ff6a1a; color: #0a0a0b; font-weight: 600; }
 </style>
 <noscript><style>html.tg-locked .dl-grid{display:grid} .tg-gate{display:none}</style></noscript>
 </head>
@@ -205,13 +228,14 @@
       Lift plan template.
       <em>Blank. Structured. Free.</em>
     </h1>
-    <p class="landing-hero__lede">
-      Thirteen pages of the document structure a competent person actually uses — cover, load data, crane duty, rigging, ground bearing, L×S risk, method, roles, sign-off. Prepared with reference to <strong>BS 7121</strong> and <strong>LOLER 1998</strong>.
-    </p>
+
+
+    <p class="tg-hero-cta"><a class="tg-submit tg-hero-btn" href="#template-gate" id="tgHeroBtn">Get the templates (Word &amp; PDF) ↓</a></p>
 
     <div class="tg-gate" id="template-gate">
       <span class="tg-gate__eyebrow">Free download · v1.0</span>
       <h2 class="tg-gate__title">Get the templates</h2>
+      <p class="tg-hint-unlock" id="tgHint" hidden role="status">Enter your name and email below and tick the box. The Word and PDF downloads unlock straight away.</p>
       <p class="tg-gate__lede">Enter your details once and all the templates on this page (Word and PDF) become available on this device.</p>
       <form class="tg-form" id="tgForm" action="https://formspree.io/f/xblkaqzy" method="POST" novalidate>
         <input type="hidden" name="source_page" value="Lift Plan Template" />
@@ -235,22 +259,29 @@
       </form>
       <noscript><p class="tg-gate__lede">Please enable JavaScript to use this form, or email <a href="mailto:contact@jmrlifting.com">contact@jmrlifting.com</a>.</p></noscript>
     </div>
-    <div class="tg-done" id="tgDone" hidden role="status" aria-live="polite"><strong>Thank you.</strong> Your templates are ready below. Choose Word or PDF.</div>
 
-    <div class="dl-grid">
-      <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lift-Plan-Template-v1.docx" data-name="JMR-Lift-Plan-Template-v1.docx"
+    <p class="landing-hero__lede">
+      Thirteen pages of the document structure a competent person actually uses — cover, load data, crane duty, rigging, ground bearing, L×S risk, method, roles, sign-off. Prepared with reference to <strong>BS 7121</strong> and <strong>LOLER 1998</strong>.
+    </p>
+
+
+    <div class="tg-done" id="tgDone" hidden role="status" aria-live="polite"><strong>Downloads unlocked.</strong> Tap a Word or PDF button below to download. If a download does not start on your phone, press and hold the button and choose download.</div>
+
+    <p class="tg-locked-note">🔒 Downloads unlock after you enter your name and email. <a href="#template-gate" class="tg-unlock-link">Enter details to unlock →</a></p>
+  <div class="dl-grid">
+      <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Lift-Plan-Template-v1.docx" data-name="JMR-Lift-Plan-Template-v1.docx"
          onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lift-Plan-Template-v1.docx',file_extension:'docx'});">
         <span class="dl-card__fmt">Word · fillable</span>
         <h2 class="dl-card__name">Download .docx</h2>
         <p class="dl-card__meta">Edit in Word or Google Docs. Duplicate the file, fill the fields, attach sketches.</p>
-        <span class="dl-card__cta">Get the Word file →</span>
+        <span class="dl-card__cta" data-label="Get the Word file →">🔒 Enter email to unlock</span>
       </a>
-      <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lift-Plan-Template-v1.pdf" data-name="JMR-Lift-Plan-Template-v1.pdf"
+      <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Lift-Plan-Template-v1.pdf" data-name="JMR-Lift-Plan-Template-v1.pdf"
          onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lift-Plan-Template-v1.pdf',file_extension:'pdf'});">
         <span class="dl-card__fmt">PDF · print / preview</span>
         <h2 class="dl-card__name">Download .pdf</h2>
         <p class="dl-card__meta">Same 13 pages, ready to print or mark up. Use the Word file if you need to type.</p>
-        <span class="dl-card__cta">Get the PDF →</span>
+        <span class="dl-card__cta" data-label="Get the PDF →">🔒 Enter email to unlock</span>
       </a>
     </div>
 
@@ -266,20 +297,21 @@
   <span class="section-eyebrow">Also free · 2 pages</span>
   <h2 class="section__title">Simple routine lift plan.</h2>
   <p class="section__lede">One crane. Known weight. Clear path. Job, chart check, rigging, sequence, shift sign-off. Stop at 75%, tandem, power lines or unknown load — that needs a full lift plan reviewed by your Appointed Person, not this sheet.</p>
+  <p class="tg-locked-note">🔒 Downloads unlock after you enter your name and email. <a href="#template-gate" class="tg-unlock-link">Enter details to unlock →</a></p>
   <div class="dl-grid">
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.docx" data-name="JMR-Simple-Routine-Lift-Plan-v1.docx"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.docx" data-name="JMR-Simple-Routine-Lift-Plan-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Simple-Routine-Lift-Plan-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 2 pages</span>
       <h2 class="dl-card__name">Simple routine plan</h2>
       <p class="dl-card__meta">Fill in Word. Duplicate the file. Never overwrite the blank.</p>
-      <span class="dl-card__cta">Get the Word file →</span>
+      <span class="dl-card__cta" data-label="Get the Word file →">🔒 Enter email to unlock</span>
     </a>
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.pdf" data-name="JMR-Simple-Routine-Lift-Plan-v1.pdf"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.pdf" data-name="JMR-Simple-Routine-Lift-Plan-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Simple-Routine-Lift-Plan-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Simple routine PDF</h2>
       <p class="dl-card__meta">Same two pages for the TBT pack.</p>
-      <span class="dl-card__cta">Get the PDF →</span>
+      <span class="dl-card__cta" data-label="Get the PDF →">🔒 Enter email to unlock</span>
     </a>
   </div>
 </section>
@@ -288,20 +320,21 @@
   <span class="section-eyebrow">Also free · 2 pages</span>
   <h2 class="section__title">Lifting method statement.</h2>
   <p class="section__lede">Common safe-system text is already written. Fill only the [JOB] gaps — site, load, crane, path, names. Not an operator form. Critical lifts still need a full lift plan reviewed by your Appointed Person.</p>
+  <p class="tg-locked-note">🔒 Downloads unlock after you enter your name and email. <a href="#template-gate" class="tg-unlock-link">Enter details to unlock →</a></p>
   <div class="dl-grid">
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lifting-Method-Statement-v1.docx" data-name="JMR-Lifting-Method-Statement-v1.docx"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Lifting-Method-Statement-v1.docx" data-name="JMR-Lifting-Method-Statement-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lifting-Method-Statement-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 2 pages</span>
       <h2 class="dl-card__name">Method statement</h2>
       <p class="dl-card__meta">Duplicate the file. Replace every [JOB] field.</p>
-      <span class="dl-card__cta">Get the Word file →</span>
+      <span class="dl-card__cta" data-label="Get the Word file →">🔒 Enter email to unlock</span>
     </a>
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lifting-Method-Statement-v1.pdf" data-name="JMR-Lifting-Method-Statement-v1.pdf"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Lifting-Method-Statement-v1.pdf" data-name="JMR-Lifting-Method-Statement-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lifting-Method-Statement-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Method statement PDF</h2>
       <p class="dl-card__meta">Same two pages for the TBT pack.</p>
-      <span class="dl-card__cta">Get the PDF →</span>
+      <span class="dl-card__cta" data-label="Get the PDF →">🔒 Enter email to unlock</span>
     </a>
   </div>
 </section>
@@ -310,34 +343,35 @@
   <span class="section-eyebrow">Also free · deck / platform</span>
   <h2 class="section__title">Offshore routine plan <em>and start-work check.</em></h2>
   <p class="section__lede">Shorter sheets for everyday platform, deck and supply-boat lifts. JMR originals — not an operator form and not an official IOGP document. Still template only. Blind, tandem, over live plant or above 75% chart: stop and use a full lift plan reviewed by your Appointed Person.</p>
+  <p class="tg-locked-note">🔒 Downloads unlock after you enter your name and email. <a href="#template-gate" class="tg-unlock-link">Enter details to unlock →</a></p>
   <div class="dl-grid">
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.docx" data-name="JMR-Offshore-Routine-Lift-Plan-v1.docx"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.docx" data-name="JMR-Offshore-Routine-Lift-Plan-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Offshore-Routine-Lift-Plan-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 2 pages</span>
       <h2 class="dl-card__name">Offshore routine lift plan</h2>
       <p class="dl-card__meta">Job, crane, load, comms, sequence, hazards, shift sign-off. PDF also available.</p>
-      <span class="dl-card__cta">Get the Word file →</span>
+      <span class="dl-card__cta" data-label="Get the Word file →">🔒 Enter email to unlock</span>
     </a>
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.pdf" data-name="JMR-Offshore-Routine-Lift-Plan-v1.pdf"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.pdf" data-name="JMR-Offshore-Routine-Lift-Plan-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Offshore-Routine-Lift-Plan-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Offshore plan PDF</h2>
       <p class="dl-card__meta">Same sheet for the TBT pack.</p>
-      <span class="dl-card__cta">Get the PDF →</span>
+      <span class="dl-card__cta" data-label="Get the PDF →">🔒 Enter email to unlock</span>
     </a>
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.docx" data-name="JMR-Pre-Lift-Start-Work-Check-v1.docx"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.docx" data-name="JMR-Pre-Lift-Start-Work-Check-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Pre-Lift-Start-Work-Check-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 1 page</span>
       <h2 class="dl-card__name">Pre-lift start-work check</h2>
       <p class="dl-card__meta">Six controls before the first hook. Worker + verifier initials.</p>
-      <span class="dl-card__cta">Get the Word file →</span>
+      <span class="dl-card__cta" data-label="Get the Word file →">🔒 Enter email to unlock</span>
     </a>
-    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.pdf" data-name="JMR-Pre-Lift-Start-Work-Check-v1.pdf"
+    <a class="dl-card tg-dl" role="button" tabindex="0" aria-disabled="true" data-file="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.pdf" data-name="JMR-Pre-Lift-Start-Work-Check-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Pre-Lift-Start-Work-Check-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Start-work check PDF</h2>
       <p class="dl-card__meta">Laminate or clip to the permit.</p>
-      <span class="dl-card__cta">Get the PDF →</span>
+      <span class="dl-card__cta" data-label="Get the PDF →">🔒 Enter email to unlock</span>
     </a>
   </div>
 </section>
@@ -428,6 +462,10 @@
     <details class="faq__item">
       <summary>Will JMR sign a form I filled in?</summary>
       <div class="faq__body"><p>Not as a rubber stamp. If you engage us, we recalculate and redraw where needed, then issue our own revision for your Appointed Person to review. The template is a starting structure, not a shortcut around engineering.</p></div>
+    </details>
+    <details class="faq__item">
+      <summary>Do I need to create an account?</summary>
+      <div class="faq__body"><p>No account needed. Enter your name and email and the Word and PDF files unlock instantly.</p></div>
     </details>
   </div>
 </section>
