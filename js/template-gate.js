@@ -162,6 +162,57 @@
     // The revealed buttons are real <a href download> links the visitor taps.
   }
 
+  // Lead delivery -------------------------------------------------------
+  // 1) Try AJAX (fetch, Accept: application/json).
+  // 2) If that fails for any reason (network, blocked request, HTTP error),
+  //    send the same data again as a normal form POST into a hidden iframe.
+  //    The visitor always gets the downloads after a valid submit.
+  function postViaIframe(fd) {
+    try {
+      var ifr = document.createElement('iframe');
+      ifr.name = 'tgLeadFrame';
+      ifr.setAttribute('aria-hidden', 'true');
+      ifr.style.display = 'none';
+      document.body.appendChild(ifr);
+      var f2 = document.createElement('form');
+      f2.method = 'POST';
+      f2.action = form.action;
+      f2.target = 'tgLeadFrame';
+      f2.style.display = 'none';
+      fd.forEach(function (v, k) {
+        if (typeof v !== 'string') return;
+        var i = document.createElement('input');
+        i.type = 'hidden'; i.name = k; i.value = v;
+        f2.appendChild(i);
+      });
+      document.body.appendChild(f2);
+      f2.submit();
+      setTimeout(function () { f2.remove(); ifr.remove(); }, 20000);
+      return true;
+    } catch (e) {
+      console.error('[template-gate] iframe fallback failed', e);
+      return false;
+    }
+  }
+
+  function finish(email, delivered) {
+    // Only a total delivery failure (AJAX and the normal POST fallback both failed) shows the error note.
+    if (delivered === 'none' && formError) formError.classList.add('is-visible');
+    try {
+      if (window.gtag) {
+        gtag('event', 'generate_lead', { value: 1, form_id: 'template_download', template: tplField ? tplField.value : '', delivered: delivered });
+        gtag('event', 'template_download', { template: tplField ? tplField.value : '', page_path: location.pathname });
+      }
+    } catch (e) { console.warn('[template-gate] analytics error', e); }
+    try {
+      success(email);
+    } catch (e) {
+      // Never show the "could not send" error for a UI problem: make sure downloads are unlocked.
+      console.error('[template-gate] error while showing the downloads', e);
+      try { remember(email); unlock(); gate.hidden = true; if (done) done.hidden = false; } catch (e2) { console.error('[template-gate] unlock failed', e2); }
+    }
+  }
+
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
     if (formError) formError.classList.remove('is-visible');
@@ -176,18 +227,29 @@
     if (subj) subj.value = 'Template download \u2013 ' + (nameI.value || '').trim();
     btn.disabled = true; btn.textContent = 'Sending\u2026';
     var fd = new FormData(form);
-    fetch(form.action, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } })
+
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 15000) : null;
+    var opts = { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } };
+    if (ctrl) opts.signal = ctrl.signal;
+
+    fetch(form.action, opts)
       .then(function (res) {
-        if (!res.ok) throw new Error('Formspree ' + res.status);
-        if (window.gtag) {
-          gtag('event', 'generate_lead', { value: 1, form_id: 'template_download', template: tplField ? tplField.value : '' });
-          gtag('event', 'template_download', { template: tplField ? tplField.value : '', page_path: location.pathname });
-        }
-        success(email);
+        if (timer) clearTimeout(timer);
+        if (res.ok) { finish(email, 'ajax'); return; }
+        return res.text().catch(function () { return ''; }).then(function (body) {
+          console.error('[template-gate] Formspree AJAX returned HTTP ' + res.status, body);
+          var sent = postViaIframe(fd);
+          console.warn('[template-gate] retried lead via normal form POST in hidden iframe:', sent);
+          finish(email, sent ? 'iframe' : 'none');
+        });
       })
-      .catch(function () {
-        if (formError) formError.classList.add('is-visible');
-        btn.disabled = false; btn.textContent = btnLabel;
+      .catch(function (err) {
+        if (timer) clearTimeout(timer);
+        console.error('[template-gate] Formspree AJAX request failed', err);
+        var sent = postViaIframe(fd);
+        console.warn('[template-gate] retried lead via normal form POST in hidden iframe:', sent);
+        finish(email, sent ? 'iframe' : 'none');
       });
   });
 
