@@ -27,6 +27,12 @@
       if (/\.docx$/i.test(name)) { a.setAttribute('download', name); }
       else { a.setAttribute('target', '_blank'); a.setAttribute('rel', 'noopener'); }
     });
+    cards.forEach(function (a) {
+      a.setAttribute('aria-disabled', 'false');
+      a.setAttribute('role', 'link');
+      var c = a.querySelector('.dl-card__cta');
+      if (c && c.getAttribute('data-label')) c.textContent = c.getAttribute('data-label');
+    });
     root.classList.remove('tg-locked');
   }
   function startDownload(file, name) {
@@ -51,11 +57,38 @@
   if (remembered()) {
     unlock();
     gate.hidden = true;
+    if (done) { done.hidden = false; done.innerHTML = '<strong>Downloads unlocked.</strong> Tap a Word or PDF button to download.'; }
   } else {
     root.classList.add('tg-locked');
+    cards.forEach(function (a) {
+      var c = a.querySelector('.dl-card__cta');
+      if (c) c.textContent = '\uD83D\uDD12 Enter email to unlock';
+    });
   }
 
-  // After unlock, card clicks download normally (href restored). Track nothing extra here.
+  // While locked, the download cards are visible but have no file link.
+  // Tapping one takes the visitor to the form and shows a short hint.
+  function goToForm() {
+    var hint = document.getElementById('tgHint');
+    if (hint) hint.hidden = false;
+    gate.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setTimeout(function () { try { nameI.focus({ preventScroll: true }); } catch (e) { nameI.focus(); } }, 450);
+  }
+  cards.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (a.getAttribute('href')) return; // unlocked: normal download
+      e.preventDefault();
+      goToForm();
+    });
+    a.addEventListener('keydown', function (e) {
+      if ((e.key === 'Enter' || e.key === ' ') && !a.getAttribute('href')) { e.preventDefault(); goToForm(); }
+    });
+  });
+  document.querySelectorAll('a.tg-unlock-link, #tgHeroBtn').forEach(function (l) {
+    l.addEventListener('click', function (e) { e.preventDefault(); goToForm(); });
+  });
+  // Arrived from tools.html via #simple / #method-statement / #offshore while locked:
+  // the browser jumps to that section, so offer the unlock link there (added in HTML).
 
   function setErr(input, errId, msg) {
     var el = document.getElementById(errId);
@@ -109,11 +142,24 @@
     remember(email);
     unlock();
     gate.hidden = true;
-    if (done) { done.hidden = false; done.setAttribute('tabindex', '-1'); }
-    var target = hashMap[location.hash] ? document.querySelector(location.hash) : (done || gate);
-    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    // Start the download of the template the visitor came for (Word file).
-    if (wanted) startDownload('lift-plans/templates/' + wanted + '.docx', wanted + '.docx');
+    var heroCta = document.querySelector('.tg-hero-cta');
+    if (heroCta) heroCta.style.display = 'none';
+    if (done) {
+      done.hidden = false;
+      done.setAttribute('tabindex', '-1');
+    }
+    // Scroll so the "Your downloads are ready" message and the buttons are in view.
+    var anchorEl = done || document.querySelector('.dl-grid');
+    if (anchorEl) {
+      var y = anchorEl.getBoundingClientRect().top + window.pageYOffset - 90;
+      window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+      try { anchorEl.focus({ preventScroll: true }); } catch (e) {}
+    }
+    var grids = document.querySelectorAll('.dl-grid');
+    grids.forEach(function (g) { g.classList.add('tg-highlight'); });
+    setTimeout(function () { grids.forEach(function (g) { g.classList.remove('tg-highlight'); }); }, 4000);
+    // No automatic download: mobile browsers often block programmatic downloads.
+    // The revealed buttons are real <a href download> links the visitor taps.
   }
 
   form.addEventListener('submit', function (ev) {

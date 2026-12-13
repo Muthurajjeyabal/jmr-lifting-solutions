@@ -38,7 +38,14 @@
     refreshing = true;
     // Only reload if the user has been idle for a moment
     // to avoid disrupting active interactions.
-    if (document.visibilityState === 'hidden') window.location.reload();
+    // Reload so the visitor gets the new version straight away, unless they are
+    // in the middle of filling a form (then the next navigation gets it).
+    var busy = Array.prototype.some.call(document.querySelectorAll('input, textarea, select'), function (el) {
+      if (el.type === 'hidden' || el.name === '_gotcha') return false;
+      if (el.type === 'checkbox' || el.type === 'radio') return el.checked !== el.defaultChecked;
+      return el.value !== '' && el.value !== el.defaultValue;
+    });
+    if (!busy) window.location.reload();
   });
 
   /* --- Optional: capture install prompt so we can show a subtle install
