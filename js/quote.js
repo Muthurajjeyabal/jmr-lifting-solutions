@@ -12,16 +12,19 @@
   var submitBtn = form.querySelector('.lg-submit');
   var submitLabel = submitBtn ? submitBtn.textContent : '';
 
+  // The optional fields live in <details id="lgMore">; open it when a link needs something inside it
+  function openMore() { var d = document.getElementById('lgMore'); if (d) d.open = true; }
+
   // quote.html?topic=discussion ticks the free technical discussion box
   try {
     var topic = new URLSearchParams(location.search).get('topic');
     var free = document.getElementById('lg-free');
-    if (topic === 'discussion' && free) free.checked = true;
+    if (topic === 'discussion' && free) { free.checked = true; openMore(); }
   } catch (e) { /* older browsers: leave default */ }
   // the in-page "Book a Free Technical Discussion" link on this page
   document.querySelectorAll('a[href="#quote"].btn-primary').forEach(function (a) {
     if (a.textContent.indexOf('Free Technical Discussion') !== -1) {
-      a.addEventListener('click', function () { var f2 = document.getElementById('lg-free'); if (f2) f2.checked = true; });
+      a.addEventListener('click', function () { var f2 = document.getElementById('lg-free'); if (f2) f2.checked = true; openMore(); });
     }
   });
 
@@ -55,6 +58,8 @@
   if (ucInput) {
     window.UPLOADCARE_PUBLIC_KEY = '3fdf9877b625442661de'; window.UPLOADCARE_LOCALE = 'en';
     form.addEventListener('focusin', loadUc, { once: true });
+    var more = document.getElementById('lgMore');
+    if (more) more.addEventListener('toggle', function () { if (more.open) loadUc(); });
     if ('IntersectionObserver' in window) {
       var io = new IntersectionObserver(function (en) { if (en[0].isIntersecting) { loadUc(); io.disconnect(); } }, { rootMargin: '300px' });
       io.observe(form);
