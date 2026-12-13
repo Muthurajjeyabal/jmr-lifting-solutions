@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#0a0a0a" />
-<title>Crane Rental Company Engineering Support | Lift Plans &amp; Documents</title>
-<meta name="description" content="Engineering and documentation support for crane rental companies: lift plans, crane utilisation, load chart documents and rigging information for your customers&#x27; jobs." />
+<title>Crane Rental Engineering Support &amp; Lift Plans | JMR Lifting</title>
+<meta name="description" content="Engineering and documentation support for crane rental companies: lift plans, crane utilisation, load chart documents and rigging information for customer jobs." />
 <meta name="author" content="JMR Lifting Solutions & Engineering" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 
@@ -22,8 +22,8 @@
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://jmrlifting.com/crane-rental-engineering-support.html" />
-<meta property="og:title" content="Crane Rental Company Engineering Support" />
-<meta property="og:description" content="Lift plans, crane utilisation and crane documentation support for crane rental and crane service companies." />
+<meta property="og:title" content="Crane Rental Engineering Support &amp; Lift Plans | JMR Lifting" />
+<meta property="og:description" content="Engineering and documentation support for crane rental companies: lift plans, crane utilisation, load chart documents and rigging information for customer jobs." />
 <meta property="og:image" content="https://jmrlifting.com/assets/images/jmr_hero.webp" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -31,8 +31,8 @@
 <meta property="og:locale" content="en" />
 
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Crane Rental Company Engineering Support" />
-<meta name="twitter:description" content="Lift plans, crane utilisation and crane documentation support for crane rental and crane service companies." />
+<meta name="twitter:title" content="Crane Rental Engineering Support &amp; Lift Plans | JMR Lifting" />
+<meta name="twitter:description" content="Engineering and documentation support for crane rental companies: lift plans, crane utilisation, load chart documents and rigging information for customer jobs." />
 <meta name="twitter:image" content="https://jmrlifting.com/assets/images/jmr_hero.webp" />
 
 <script type="application/ld+json">
@@ -61,7 +61,7 @@
         ]
       },
       "sameAs": [
-        "https://wa.me/918111002266"
+        "https://www.youtube.com/@jmrliftingsolutions", "https://wa.me/918111002266"
       ]
     },
     {
@@ -317,7 +317,7 @@
 <section class="section section--muted lg-quote" id="quote">
   <span class="section-eyebrow">06 — Request a quote</span>
   <h2 class="section__title">Request a quote. <em>Fixed price after scope confirmation.</em></h2>
-  <div id="lgFormIntro"><p class="section__lede">Only your name, email and project location are essential. Add crane and load details if you have them: they help us quote accurately.</p></div>
+  <div id="lgFormIntro"><p class="section__lede">Four fields are enough to start: your name, email, load weight (approximate is fine) and project location. Everything else is optional.</p></div>
   <div class="lg-panel">
       <form class="lg-form" action="https://formspree.io/f/xblkaqzy" method="POST" novalidate>
         <input type="hidden" name="_subject" value="Quote request — Crane Rental Company Engineering Support" />
@@ -327,20 +327,26 @@
         <div class="lg-row">
           <div class="lg-field"><label for="lg-name">Full name <span class="lg-req">*</span></label>
             <input type="text" id="lg-name" name="name" required autocomplete="name" enterkeyhint="next" /><span class="lg-error" id="lg-name-err" role="alert"></span></div>
-          <div class="lg-field"><label for="lg-company">Company name</label>
-            <input type="text" id="lg-company" name="company" autocomplete="organization" enterkeyhint="next" /></div>
-        </div>
-        <div class="lg-row">
           <div class="lg-field"><label for="lg-email">Business email <span class="lg-req">*</span></label>
             <input type="email" id="lg-email" name="email" required autocomplete="email" inputmode="email" enterkeyhint="next" /><span class="lg-error" id="lg-email-err" role="alert"></span></div>
-          <div class="lg-field"><label for="lg-phone">WhatsApp / contact number</label>
-            <input type="tel" id="lg-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+country code" enterkeyhint="next" /></div>
         </div>
         <div class="lg-row">
+          <div class="lg-field"><label for="lg-weight">Load weight (t) <span class="lg-req">*</span></label>
+            <input type="number" id="lg-weight" name="load_weight_t" required inputmode="decimal" min="0" step="any" enterkeyhint="next" /><span class="lg-error" id="lg-weight-err" role="alert"></span></div>
           <div class="lg-field"><label for="lg-location">Project location <span class="lg-req">*</span></label>
             <input type="text" id="lg-location" name="location" required enterkeyhint="next" /><span class="lg-error" id="lg-location-err" role="alert"></span></div>
-          <div class="lg-field"><label for="lg-service">Type of service required <span class="lg-req">*</span></label>
-            <select id="lg-service" name="service" required>
+        </div>
+        <details class="lg-details" id="lgMore">
+          <summary>Add more details (optional)<small>Company, phone, service, crane, project description, files</small></summary>
+          <div class="lg-details__body">
+            <div class="lg-row">
+              <div class="lg-field"><label for="lg-company">Company name</label>
+                <input type="text" id="lg-company" name="company" autocomplete="organization" enterkeyhint="next" /></div>
+              <div class="lg-field"><label for="lg-phone">WhatsApp / contact number</label>
+                <input type="tel" id="lg-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+country code" enterkeyhint="next" /></div>
+            </div>
+            <div class="lg-field"><label for="lg-service">Type of service required</label>
+            <select id="lg-service" name="service">
             <option value="Lift plan preparation (Oil &amp; Gas)">Lift plan preparation (Oil &amp; Gas)</option>
             <option value="Offshore pedestal crane lift planning">Offshore pedestal crane lift planning</option>
             <option value="Crane rental company engineering support" selected>Crane rental company engineering support</option>
@@ -352,26 +358,25 @@
             <option value="Other / not sure">Other / not sure</option>
             
             </select></div>
-        </div>
-        <div class="lg-row lg-row--3">
-          <div class="lg-field"><label for="lg-cap">Crane capacity (t)</label>
-            <input type="number" id="lg-cap" name="crane_capacity_t" inputmode="decimal" min="0" step="any" /></div>
-          <div class="lg-field"><label for="lg-weight">Load weight (t)</label>
-            <input type="number" id="lg-weight" name="load_weight_t" inputmode="decimal" min="0" step="any" /></div>
-          <div class="lg-field"><label for="lg-radius">Lifting radius (m)</label>
-            <input type="number" id="lg-radius" name="lifting_radius_m" inputmode="decimal" min="0" step="any" /></div>
-        </div>
-        <div class="lg-field"><label for="lg-message">Project description</label>
-          <textarea id="lg-message" name="message" rows="4" placeholder="What is being lifted, where, and what you need prepared."></textarea></div>
-        <div class="lg-row">
-          <div class="lg-field"><label for="lg-date">Required delivery date</label>
-            <input type="date" id="lg-date" name="required_delivery_date" /></div>
-          <div class="lg-field"><label>File upload (optional)</label>
-            <input type="hidden" role="uploadcare-uploader" name="attachments" data-public-key="3fdf9877b625442661de" data-multiple="true" data-multiple-max="5" data-multiple-min="0" data-images-only="false" data-clearable="true" data-tabs="file url camera" data-source-list="local, url, gdrive, dropbox" data-locale-translations='{"en":{"buttons":{"choose":{"files":{"one":"Attach file","other":"Attach files"}}}}}' />
-            <div id="uploadedFiles" aria-live="polite"></div>
-            <p class="lg-hint">Drawings, load charts, photos. Files are stored on Uploadcare, as on our contact page. You can also send files by email or WhatsApp after submitting.</p></div>
-        </div>
-        <label class="lg-check"><input type="checkbox" name="free_discussion" id="lg-free" value="Yes" /> <span>I would also like to book the free 15-minute technical discussion</span></label>
+            <div class="lg-row">
+              <div class="lg-field"><label for="lg-cap">Crane capacity (t)</label>
+                <input type="number" id="lg-cap" name="crane_capacity_t" inputmode="decimal" min="0" step="any" /></div>
+              <div class="lg-field"><label for="lg-radius">Lifting radius (m)</label>
+                <input type="number" id="lg-radius" name="lifting_radius_m" inputmode="decimal" min="0" step="any" /></div>
+            </div>
+            <div class="lg-field"><label for="lg-message">Project description</label>
+              <textarea id="lg-message" name="message" rows="4" placeholder="What is being lifted, where, and what you need prepared."></textarea></div>
+            <div class="lg-row">
+              <div class="lg-field"><label for="lg-date">Required delivery date</label>
+                <input type="date" id="lg-date" name="required_delivery_date" /></div>
+              <div class="lg-field"><label>File upload (optional)</label>
+                <input type="hidden" role="uploadcare-uploader" name="attachments" data-public-key="3fdf9877b625442661de" data-multiple="true" data-multiple-max="5" data-multiple-min="0" data-images-only="false" data-clearable="true" data-tabs="file url camera" data-source-list="local, url, gdrive, dropbox" data-locale-translations='{"en":{"buttons":{"choose":{"files":{"one":"Attach file","other":"Attach files"}}}}}' />
+                <div id="uploadedFiles" aria-live="polite"></div>
+                <p class="lg-hint">Drawings, load charts, photos. Files are stored on Uploadcare, as on our contact page. You can also send files by email or WhatsApp after submitting.</p></div>
+            </div>
+            <label class="lg-check"><input type="checkbox" name="free_discussion" id="lg-free" value="Yes" /> <span>I would also like to book the free 15-minute technical discussion</span></label>
+          </div>
+        </details>
         <div class="lg-form-error" id="lgFormError" role="alert">We could not send your enquiry. Please try again, or message us on <a href="https://wa.me/918111002266?text=Hi%20JMR%20Lifting%2C%20I%20tried%20the%20quote%20form%20but%20it%20did%20not%20send.%20Crane%20Rental%20Company%20Engineering%20Support" target="_blank" rel="noopener">WhatsApp</a> or email <a href="mailto:contact@jmrlifting.com">contact@jmrlifting.com</a>.</div>
         <button type="submit" class="lg-submit">Submit Enquiry</button>
         <p class="lg-fineprint">We reply within 24 hours on working days. Detailed engineering calculations and lift plans are a paid professional service, quoted as a fixed price after scope confirmation. By submitting you agree we may contact you about this enquiry.</p>
@@ -499,6 +504,7 @@
         <a href="quote.html">Request a Quote</a>
         <a href="mailto:contact@jmrlifting.com">contact@jmrlifting.com</a>
         <a href="https://wa.me/918111002266" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="footer__social" href="https://www.youtube.com/@jmrliftingsolutions" target="_blank" rel="noopener" aria-label="JMR Lifting Solutions on YouTube (opens in a new tab)"><svg class="footer__social-icon" width="20" height="14" viewBox="0 0 20 14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.6 2.2A2.5 2.5 0 0 0 17.8.4C16.2 0 10 0 10 0S3.8 0 2.2.4A2.5 2.5 0 0 0 .4 2.2C0 3.8 0 7 0 7s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C3.8 14 10 14 10 14s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C20 10.2 20 7 20 7s0-3.2-.4-4.8zM8 10V4l5.2 3L8 10z"/></svg><span>YouTube</span></a>
       </div>
     </div>
     <div class="footer__bottom">

@@ -293,6 +293,7 @@ FOOTER = f'''<footer class="footer">
         <a href="/quote.html">Request a Quote</a>
         <a href="mailto:contact@jmrlifting.com">contact@jmrlifting.com</a>
         <a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="footer__social" href="https://www.youtube.com/@jmrliftingsolutions" target="_blank" rel="noopener" aria-label="JMR Lifting Solutions on YouTube (opens in a new tab)"><svg class="footer__social-icon" width="20" height="14" viewBox="0 0 20 14" aria-hidden="true" focusable="false"><path fill="currentColor" d="M19.6 2.2A2.5 2.5 0 0 0 17.8.4C16.2 0 10 0 10 0S3.8 0 2.2.4A2.5 2.5 0 0 0 .4 2.2C0 3.8 0 7 0 7s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C3.8 14 10 14 10 14s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8C20 10.2 20 7 20 7s0-3.2-.4-4.8zM8 10V4l5.2 3L8 10z"/></svg><span>YouTube</span></a>
       </div>
     </div>
     <div class="footer__bottom">
@@ -379,7 +380,7 @@ def tail(v_js, fab_text):
 
 ORG = {"@type": ["Organization", "ProfessionalService"], "@id": SITE + "/#organization", "name": "JMR Lifting Solutions & Engineering",
        "url": SITE + "/", "logo": SITE + "/assets/icons/icon-512.png", "email": "contact@jmrlifting.com",
-       "sameAs": ["https://wa.me/" + WA]}
+       "sameAs": ["https://www.youtube.com/@jmrliftingsolutions", "https://wa.me/" + WA]}
 
 # ---------------------------------------------------------------- listing page
 def card(p):
@@ -402,8 +403,8 @@ def build_listing(posts):
         chips += f'<button type="button" class="ins-chip" data-cat="{c[0]}" aria-pressed="false">{esc(c[1])} <span>{n}</span></button>'
     cards = '\n'.join(card(p) for p in posts) if posts else ''
     empty_static = '' if posts else '<p class="ins-empty ins-empty--static">The first articles are being prepared. In the meantime, <a href="/quote.html">talk to JMR about your lift</a>.</p>'
-    title = 'Insights & Updates | Lifting Engineering Knowledge | JMR Lifting'
-    desc = 'Practical lifting engineering articles from JMR Lifting Solutions: lift planning, rigging, crane operations, offshore lifting and lifting safety. General guidance for lifting professionals.'
+    title = 'Insights & Updates | Lifting Engineering Articles | JMR'
+    desc = 'Practical lifting engineering articles from JMR Lifting Solutions on lift planning, rigging, crane operations and offshore lifting. General guidance only.'
     canonical = SITE + '/insights/'
     jsonld = {"@context": "https://schema.org", "@graph": [
         ORG,
@@ -413,8 +414,8 @@ def build_listing(posts):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Insights & Updates", "item": canonical}]}]}
-    page = head(title, desc, canonical, 'Insights & Updates — JMR Lifting Solutions & Engineering',
-                'Practical lifting engineering articles: lift planning, rigging, crane operations, offshore lifting and lifting safety.',
+    page = head(title, desc, canonical, title,
+                desc,
                 SITE + '/assets/images/jmr_hero.webp', '<meta property="og:type" content="website" />', jsonld)
     page += f'''
 <body class="ins-page">
