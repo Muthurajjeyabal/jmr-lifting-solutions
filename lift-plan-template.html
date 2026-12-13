@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="tg-locked">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -120,7 +120,43 @@
   @media (max-width: 720px) {
     .dl-grid, .inside-list { grid-template-columns: 1fr; }
   }
+  /* Template download gate */
+  html.tg-locked .dl-grid { display: none; }
+  .tg-gate { margin: 36px 0 12px; max-width: 680px; padding: 26px 24px; border: 1px solid rgba(255,106,26,0.4); border-radius: 12px; background: rgba(255,106,26,0.05); scroll-margin-top: 96px; }
+  .tg-gate[hidden], .tg-done[hidden] { display: none; }
+  .tg-gate__eyebrow { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #ff6a1a; }
+  .tg-gate__title { font-family: 'Fraunces', serif; font-size: clamp(22px, 4vw, 28px); margin: 6px 0 8px; color: #eae7e0; }
+  .tg-gate__lede { font-size: 14px; line-height: 1.6; color: rgba(234,231,224,0.7); margin: 0 0 18px; }
+  .tg-form { display: flex; flex-direction: column; gap: 14px; }
+  .tg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .tg-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .tg-field label { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: rgba(234,231,224,0.7); }
+  .tg-req { color: #ff6a1a; }
+  .tg-field input { width: 100%; box-sizing: border-box; padding: 13px 14px; font: 16px 'Inter Tight', sans-serif; color: #f5f4ef; background: rgba(0,0,0,0.35); border: 1px solid rgba(255,255,255,0.16); border-radius: 8px; }
+  .tg-field input:focus { outline: none; border-color: #ff6a1a; }
+  .tg-field input[aria-invalid="true"] { border-color: #ff8a80; }
+  .tg-err { display: none; font-size: 12.5px; color: #ff8a80; }
+  .tg-err.is-visible { display: block; }
+  .tg-consent { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.5; color: rgba(234,231,224,0.8); cursor: pointer; }
+  .tg-consent input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: #ff6a1a; flex-shrink: 0; }
+  .tg-consent.is-invalid span { color: #ff8a80; }
+  .tg-privacy { font-size: 12.5px; color: rgba(234,231,224,0.55); margin: 0; }
+  .tg-privacy a { color: #ff6a1a; }
+  .tg-submit { align-self: flex-start; padding: 14px 26px; border: 0; border-radius: 999px; background: #ff6a1a; color: #0a0a0b; font: 700 14px 'Inter Tight', sans-serif; letter-spacing: .5px; text-transform: uppercase; cursor: pointer; }
+  .tg-submit:disabled { opacity: .65; cursor: wait; }
+  .tg-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+  .tg-form-error { display: none; padding: 12px 14px; border: 1px solid rgba(255,138,128,0.5); border-radius: 8px; font-size: 14px; color: #ffb3ab; }
+  .tg-form-error.is-visible { display: block; }
+  .tg-form-error a { color: #ff9a5c; }
+  .tg-done { margin: 36px 0 0; max-width: 680px; padding: 16px 20px; border-left: 3px solid #ff6a1a; background: rgba(255,106,26,0.06); font-size: 15px; line-height: 1.6; color: #eae7e0; }
+  .tg-done + .dl-grid, .tg-done ~ .dl-grid { margin-top: 16px; }
+  .tg-dl { cursor: pointer; }
+  .tg-locked-note { display: none; margin: 28px 0 0; font-size: 14px; color: rgba(234,231,224,0.7); }
+  html.tg-locked .tg-locked-note { display: block; }
+  .tg-locked-note a { color: #ff6a1a; }
+  @media (max-width: 720px) { .tg-row { grid-template-columns: 1fr; } .tg-submit { align-self: stretch; } .tg-gate { padding: 22px 16px; } }
 </style>
+<noscript><style>html.tg-locked .dl-grid{display:grid} .tg-gate{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -173,15 +209,43 @@
       Thirteen pages of the document structure a competent person actually uses — cover, load data, crane duty, rigging, ground bearing, L×S risk, method, roles, sign-off. Prepared with reference to <strong>BS 7121</strong> and <strong>LOLER 1998</strong>.
     </p>
 
+    <div class="tg-gate" id="template-gate">
+      <span class="tg-gate__eyebrow">Free download · v1.0</span>
+      <h2 class="tg-gate__title">Get the templates</h2>
+      <p class="tg-gate__lede">Enter your details once and all the templates on this page (Word and PDF) become available on this device.</p>
+      <form class="tg-form" id="tgForm" action="https://formspree.io/f/xblkaqzy" method="POST" novalidate>
+        <input type="hidden" name="source_page" value="Lift Plan Template" />
+        <input type="hidden" name="template" id="tgTemplate" value="JMR-Lift-Plan-Template-v1" />
+        <input type="hidden" name="_subject" id="tgSubject" value="Template download" />
+        <input type="hidden" name="form_type" value="template_download" />
+        <div class="tg-hp" aria-hidden="true"><label>Leave this empty <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></div>
+        <div class="tg-row">
+          <div class="tg-field"><label for="tg-name">Name <span class="tg-req">*</span></label>
+            <input type="text" id="tg-name" name="name" required autocomplete="name" /><span class="tg-err" id="tg-name-err" role="alert"></span></div>
+          <div class="tg-field"><label for="tg-email">Email <span class="tg-req">*</span></label>
+            <input type="email" id="tg-email" name="email" required autocomplete="email" inputmode="email" /><span class="tg-err" id="tg-email-err" role="alert"></span></div>
+        </div>
+        <div class="tg-field"><label for="tg-company">Company (optional)</label>
+          <input type="text" id="tg-company" name="company" autocomplete="organization" /></div>
+        <label class="tg-consent" id="tgConsentWrap"><input type="checkbox" id="tg-consent" name="consent" value="Yes" required /> <span>JMR Lifting Solutions may email me about this template and related lifting services. I can unsubscribe at any time. <span class="tg-req">*</span></span></label>
+        <span class="tg-err" id="tg-consent-err" role="alert"></span>
+        <p class="tg-privacy">How we handle your details: <a href="https://liftplan.jmrlifting.com/privacy.html" target="_blank" rel="noopener">Privacy policy</a>.</p>
+        <div class="tg-form-error" id="tgFormError" role="alert">We could not send your details. Please try again, or email <a href="mailto:contact@jmrlifting.com">contact@jmrlifting.com</a> or message us on <a href="https://wa.me/918111002266?text=Hi%20JMR%20Lifting%2C%20I%20would%20like%20the%20lift%20plan%20template." target="_blank" rel="noopener">WhatsApp</a> and we will send the template.</div>
+        <button type="submit" class="tg-submit" id="tgSubmit">Get the templates</button>
+      </form>
+      <noscript><p class="tg-gate__lede">Please enable JavaScript to use this form, or email <a href="mailto:contact@jmrlifting.com">contact@jmrlifting.com</a>.</p></noscript>
+    </div>
+    <div class="tg-done" id="tgDone" hidden role="status" aria-live="polite"><strong>Thank you.</strong> Your templates are ready below. Choose Word or PDF.</div>
+
     <div class="dl-grid">
-      <a class="dl-card" href="lift-plans/templates/JMR-Lift-Plan-Template-v1.docx" download
+      <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lift-Plan-Template-v1.docx" data-name="JMR-Lift-Plan-Template-v1.docx"
          onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lift-Plan-Template-v1.docx',file_extension:'docx'});">
         <span class="dl-card__fmt">Word · fillable</span>
         <h2 class="dl-card__name">Download .docx</h2>
         <p class="dl-card__meta">Edit in Word or Google Docs. Duplicate the file, fill the fields, attach sketches.</p>
         <span class="dl-card__cta">Get the Word file →</span>
       </a>
-      <a class="dl-card" href="lift-plans/templates/JMR-Lift-Plan-Template-v1.pdf" target="_blank" rel="noopener"
+      <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lift-Plan-Template-v1.pdf" data-name="JMR-Lift-Plan-Template-v1.pdf"
          onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lift-Plan-Template-v1.pdf',file_extension:'pdf'});">
         <span class="dl-card__fmt">PDF · print / preview</span>
         <h2 class="dl-card__name">Download .pdf</h2>
@@ -203,14 +267,14 @@
   <h2 class="section__title">Simple routine lift plan.</h2>
   <p class="section__lede">One crane. Known weight. Clear path. Job, chart check, rigging, sequence, shift sign-off. Stop at 75%, tandem, power lines or unknown load — that needs a full lift plan reviewed by your Appointed Person, not this sheet.</p>
   <div class="dl-grid">
-    <a class="dl-card" href="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.docx" download
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.docx" data-name="JMR-Simple-Routine-Lift-Plan-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Simple-Routine-Lift-Plan-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 2 pages</span>
       <h2 class="dl-card__name">Simple routine plan</h2>
       <p class="dl-card__meta">Fill in Word. Duplicate the file. Never overwrite the blank.</p>
       <span class="dl-card__cta">Get the Word file →</span>
     </a>
-    <a class="dl-card" href="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.pdf" target="_blank" rel="noopener"
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Simple-Routine-Lift-Plan-v1.pdf" data-name="JMR-Simple-Routine-Lift-Plan-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Simple-Routine-Lift-Plan-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Simple routine PDF</h2>
@@ -225,14 +289,14 @@
   <h2 class="section__title">Lifting method statement.</h2>
   <p class="section__lede">Common safe-system text is already written. Fill only the [JOB] gaps — site, load, crane, path, names. Not an operator form. Critical lifts still need a full lift plan reviewed by your Appointed Person.</p>
   <div class="dl-grid">
-    <a class="dl-card" href="lift-plans/templates/JMR-Lifting-Method-Statement-v1.docx" download
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lifting-Method-Statement-v1.docx" data-name="JMR-Lifting-Method-Statement-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lifting-Method-Statement-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 2 pages</span>
       <h2 class="dl-card__name">Method statement</h2>
       <p class="dl-card__meta">Duplicate the file. Replace every [JOB] field.</p>
       <span class="dl-card__cta">Get the Word file →</span>
     </a>
-    <a class="dl-card" href="lift-plans/templates/JMR-Lifting-Method-Statement-v1.pdf" target="_blank" rel="noopener"
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Lifting-Method-Statement-v1.pdf" data-name="JMR-Lifting-Method-Statement-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Lifting-Method-Statement-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Method statement PDF</h2>
@@ -247,28 +311,28 @@
   <h2 class="section__title">Offshore routine plan <em>and start-work check.</em></h2>
   <p class="section__lede">Shorter sheets for everyday platform, deck and supply-boat lifts. JMR originals — not an operator form and not an official IOGP document. Still template only. Blind, tandem, over live plant or above 75% chart: stop and use a full lift plan reviewed by your Appointed Person.</p>
   <div class="dl-grid">
-    <a class="dl-card" href="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.docx" download
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.docx" data-name="JMR-Offshore-Routine-Lift-Plan-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Offshore-Routine-Lift-Plan-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 2 pages</span>
       <h2 class="dl-card__name">Offshore routine lift plan</h2>
       <p class="dl-card__meta">Job, crane, load, comms, sequence, hazards, shift sign-off. PDF also available.</p>
       <span class="dl-card__cta">Get the Word file →</span>
     </a>
-    <a class="dl-card" href="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.pdf" target="_blank" rel="noopener"
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Offshore-Routine-Lift-Plan-v1.pdf" data-name="JMR-Offshore-Routine-Lift-Plan-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Offshore-Routine-Lift-Plan-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Offshore plan PDF</h2>
       <p class="dl-card__meta">Same sheet for the TBT pack.</p>
       <span class="dl-card__cta">Get the PDF →</span>
     </a>
-    <a class="dl-card" href="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.docx" download
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.docx" data-name="JMR-Pre-Lift-Start-Work-Check-v1.docx"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Pre-Lift-Start-Work-Check-v1.docx',file_extension:'docx'});">
       <span class="dl-card__fmt">Word · 1 page</span>
       <h2 class="dl-card__name">Pre-lift start-work check</h2>
       <p class="dl-card__meta">Six controls before the first hook. Worker + verifier initials.</p>
       <span class="dl-card__cta">Get the Word file →</span>
     </a>
-    <a class="dl-card" href="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.pdf" target="_blank" rel="noopener"
+    <a class="dl-card tg-dl" role="link" tabindex="0" data-file="lift-plans/templates/JMR-Pre-Lift-Start-Work-Check-v1.pdf" data-name="JMR-Pre-Lift-Start-Work-Check-v1.pdf"
        onclick="if(window.gtag) gtag('event','file_download',{file_name:'JMR-Pre-Lift-Start-Work-Check-v1.pdf',file_extension:'pdf'});">
       <span class="dl-card__fmt">PDF · print</span>
       <h2 class="dl-card__name">Start-work check PDF</h2>
@@ -454,6 +518,7 @@
   </div>
 </footer>
 
+<script src="js/template-gate.js" defer></script>
 <script src="js/main.js" defer></script>
 <a class="wa-fab" href="https://wa.me/918111002266?text=Hi%20JMR%20Lifting%2C%20I%20downloaded%20the%20lift%20plan%20template%20and%20need%20help%20with%20a%20lift%20plan." target="_blank" rel="noopener" aria-label="Chat with JMR Lifting on WhatsApp">
   <span class="wa-fab__pulse" aria-hidden="true"></span>
