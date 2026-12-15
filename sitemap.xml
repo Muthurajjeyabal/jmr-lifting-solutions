@@ -93,9 +93,15 @@
   <!-- insights:start -->
   <url>
     <loc>https://jmrlifting.com/insights/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jmrlifting.com/insights/lesson-01-what-is-a-lifting-operation/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jmrlifting.com/insights/tandem-lift-planning-load-share-key-checks/</loc>
