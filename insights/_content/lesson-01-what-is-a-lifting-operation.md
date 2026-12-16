@@ -86,7 +86,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 02: Lifting terminology A–Z.** We cover the words you will hear on every lift (WLL, SWL, radius, slinger, tag line and more) so that everyone on the team means the same thing.
+**[Lesson 02: Lifting terminology A–Z](/insights/lesson-02-lifting-terminology-a-z/).** We cover the words you will hear on every lift (WLL, SWL, radius, slinger, tag line and more) so that everyone on the team means the same thing.
 
 Prefer a quick recap? [Watch the 50-second Short for Lesson 01 on YouTube](https://www.youtube.com/watch?v=v3zEQnHDyVs).
 
