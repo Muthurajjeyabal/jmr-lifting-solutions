@@ -27,6 +27,29 @@
  ],
  "posts": [
   {
+   "slug": "lesson-03-who-does-what-on-a-lift",
+   "title": "Lesson 03: Who Does What on a Lift? The Five Key Lifting Roles",
+   "url": "/insights/lesson-03-who-does-what-on-a-lift/",
+   "date": "2026-12-17",
+   "category": "Lifting Safety & Best Practices",
+   "category_slug": "lifting-safety-best-practices",
+   "type": "technical",
+   "excerpt": "Lesson 3 of 66 in the JMR A–Z Lifting & Rigging course. Five people, one lift: what the appointed person, lift supervisor, crane operator, slinger/signaller and rigger each do.",
+   "image": "/insights/img/lesson-03-who-does-what.svg",
+   "tags": [
+    "lifting roles",
+    "lifting course",
+    "lesson 03",
+    "appointed person",
+    "lift supervisor",
+    "crane operator",
+    "slinger signaller",
+    "rigger"
+   ],
+   "read_min": 4,
+   "text": "lesson 3 of 66 in the jmr a–z lifting & rigging course. module 1: basics. ← previous lesson: lesson 02: lifting terminology a–z in lesson 01 we saw that every lifting operation has five parts, and one of them is people . a safe lift is never a one person job. each person on the team has a clear role, and everyone must know who is doing what before the load leaves the ground. this lesson explains the five key roles you will meet on most lifts. job titles and the exact split of duties vary by country, company and site. one competent person may cover more than one role on a simple lift. what matters is that every duty below is covered by someone who is trained, competent and named in the lift plan. the five key roles 1. appointed person (ap) the appointed person plans the lift. they assess the job, choose suitable equipment, and prepare the lift plan together with the risk assessment . the appointed person has overall control of the lifting operation on behalf of the organisation, even when they are not standing next to the crane. if the job changes, the plan must be reviewed by them before work continues. 2. lift supervisor the lift supervisor controls the lift on site. they brief the team, check that the conditions on site match the plan (ground, weather, access, exclusion zone), and make sure the plan is followed step by step. if something on site does not match the plan, the supervisor stops the job and refers it back to the appointed person. 3. crane operator the crane operator operates the crane safely and within its limits. before the lift they check the crane, its configuration and the load chart for the actual radius and hook load (remember from lesson 02: load + rigging + hook block). during the lift they move the crane only on clear signals from the designated signaller. if a signal is unclear, or the operator cannot see the signaller and has no radio contact, they stop. 4. slinger / signaller the slinger attaches and detaches the load using the correct rigging. the signaller directs the crane operator with agreed hand signals or radio. often one person does both jobs. the key rule: one signaller at a time . the crane operator should take movement signals from only one designated person, so there are no mixed messages. 5. rigger the rigger selects, inspects and fits the rigging, especially for complex or heavy loads: multi leg slings, spreader or lifting beams, tandem lifts, or loads with an off centre centre of gravity. offshore, the rigger is often the person who prepares and checks the rigging before every lift. roles at a glance role main duty key question they answer appointed person plans the lift, lift plan + risk assessment \"is this lift planned and safe on paper?\" lift supervisor controls the lift on site \"are we doing what the plan says?\" crane operator operates the crane within the load chart \"is the load within the crane's capacity, and is the signal clear?\" slinger / signaller attaches the load and gives the signals \"is the load slung correctly, and is the path clear?\" rigger selects, inspects and fits the rigging \"is the rigging right and fit for this load?\" anyone can call stop there is one duty every person on site shares: anyone can call stop if something looks unsafe . the crane operator must obey an emergency stop signal from anyone, not only from the designated signaller. stopping a lift is never wrong; carrying on with a doubt can be. before lift team checklist every role is filled by a trained, competent person named in the lift plan. the team has had a toolbox talk or briefing on this lift. everyone knows who the one signaller is, and the signals or radio channel to be used. the exclusion zone is set up and controlled. everyone knows how to call stop. quick quiz try these before reading the answers. 1. who prepares the lift plan and the risk assessment? 2. from how many people should the crane operator take movement signals? 3. who makes sure the lift on site follows the plan? 4. who may give an emergency stop signal? answers 1. the appointed person. 2. one: the designated signaller. 3. the lift supervisor. 4. anyone who sees a danger. the crane operator must obey an emergency stop from anyone. next lesson lesson 04: swl, wll, mbl and safety factor explained. we look at what each of these numbers means, how they relate to each other, and why the breaking load is never a load you may lift. prefer a quick recap? watch the lesson 03 short on youtube. this article is general educational guidance for beginners and is not a substitute for your company procedures, the lift plan, the crane manufacturer's instructions, applicable regulations or the advice of a competent person. always follow the lift plan for your own job."
+  },
+  {
    "slug": "lesson-02-lifting-terminology-a-z",
    "title": "Lesson 02: Lifting Terminology A–Z, Six Lifting Words You Must Know",
    "url": "/insights/lesson-02-lifting-terminology-a-z/",

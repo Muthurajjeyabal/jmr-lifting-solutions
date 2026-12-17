@@ -88,7 +88,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 03: Who does what on a lift.** We look at the roles of the appointed person, the lift supervisor, the crane operator, the slinger / signaller and the rigger.
+**[Lesson 03: Who does what on a lift](/insights/lesson-03-who-does-what-on-a-lift/).** We look at the roles of the appointed person, the lift supervisor, the crane operator, the slinger / signaller and the rigger.
 
 Prefer a quick recap? [Watch the Lesson 02 Short on YouTube](https://www.youtube.com/watch?v=NNu0JzBxSlE).
 
