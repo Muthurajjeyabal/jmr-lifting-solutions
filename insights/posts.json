@@ -27,6 +27,29 @@
  ],
  "posts": [
   {
+   "slug": "lesson-04-swl-wll-mbl-safety-factor",
+   "title": "Lesson 04: SWL, WLL, MBL and Safety Factor Explained",
+   "url": "/insights/lesson-04-swl-wll-mbl-safety-factor/",
+   "date": "2026-12-19",
+   "category": "Lifting Safety & Best Practices",
+   "category_slug": "lifting-safety-best-practices",
+   "type": "technical",
+   "excerpt": "Lesson 4 of 66 in the JMR A–Z Lifting & Rigging course. What MBL, safety factor, WLL and SWL mean, how they relate, and why the weakest item sets the limit of the lift.",
+   "image": "/insights/img/lesson-04-swl-wll-mbl.svg",
+   "tags": [
+    "SWL",
+    "WLL",
+    "MBL",
+    "safety factor",
+    "lifting course",
+    "lesson 04",
+    "shackles",
+    "slings"
+   ],
+   "read_min": 5,
+   "text": "lesson 4 of 66 in the jmr a–z lifting & rigging course. module 1: basics. ← previous lesson: lesson 03: who does what on a lift? in lesson 02 we met swl and wll as the maximum load an item may lift in service. this lesson explains where that number comes from. four terms you must not mix up mbl: minimum breaking load (or mbf). the minimum breaking load , also called the minimum breaking force (mbf) , is the lowest load at which a new item is expected to break or fail under a straight pull, as declared by the manufacturer. it is not a load you may lift. safety factor (sf), also called design factor. the safety factor is the ratio between the mbl and the wll. a factor of 5:1 means the mbl is five times the wll. the margin covers wear, shock loading, uneven load share and ageing. it is a design margin, not spare capacity . wll: working load limit. the working load limit is the maximum load an item is designed to lift in normal service, marked on the item or its tag. never exceed the wll. how the item is used can reduce it, for example a choke hitch, sling legs at an angle, or side loading on a shackle. swl: safe working load. the safe working load is the certified maximum load for the equipment, or for a complete assembly, in its actual configuration . the swl can never exceed the wll , and it is set by the weakest link in the assembly. terms are used slightly differently from company to company, so always follow the markings, the certificate and your company procedure. the formula wll = mbl ÷ safety factor for example, a wire rope sling with an mbl of 25 t and a safety factor of 5 has a wll of 25 ÷ 5 = 5.0 t . standard safety factors and worked examples safety factors are set by the product standard and the manufacturer. the values below are typical conservative values. always use the manufacturer's wll for the actual item. accessory typical safety factor worked example chain slings (grade 80 / 100) 4:1 20 t mbl ÷ 4 = 5.0 t wll wire rope slings 5:1 25 t mbl ÷ 5 = 5.0 t wll shackles (typical offshore / alloy bow) 6:1 28.5 t mbl ÷ 6 = 4.75 t wll webbing slings / roundslings (en 1492) 7:1 21 t mbl ÷ 7 = 3.0 t wll a higher safety factor does not mean a stronger item. compare items by their wll , never by their mbl alone. the weakest link sets the limit a rigging assembly is only as strong as its weakest item: crane hook: 10 t wire rope sling: 5.0 t wll shackle: 4.75 t wll the assembly limit is 4.75 t , the shackle. if the crane load chart at the actual radius and configuration allows only 4.0 t , the limit for this lift is 4.0 t . the limit is always the lowest of all the limits. common mistakes to avoid confusing mbl with wll. a breaking load is not a working limit. confusing proof load with wll. many accessories are proof tested at about twice the wll (2 × wll). a proof load is a test load, not a working limit. thinking the safety factor is spare capacity. the margin is there for wear, shock and uncertainty. lifting above the wll removes that protection. checking only one item and missing a smaller shackle or lifting point. pre lift verification checklist [ ] every sling, shackle, link and lifting point has a legible wll (or swl) marking. [ ] the marked wll matches the certificate and the lift plan. [ ] the weakest item in the assembly has been identified, with any reductions applied. [ ] the crane load chart capacity at the actual radius is known, with hook load accounted for. [ ] the planned load is within the lowest limit, and every item is in good condition and in date. if anything is unclear, stop and ask the lift supervisor or appointed person . quick quiz try these before reading the answers. 1. what does mbl mean, and may you lift it? 2. a wire rope sling has an mbl of 25 t and a safety factor of 5. what is its wll? 3. an assembly has a 10 t hook, a 5.0 t sling and a 4.75 t shackle. what is the assembly limit? 4. why must the safety factor not be used as spare capacity? answers 1. minimum breaking load (or minimum breaking force): the lowest load at which the item is expected to break or fail. no, it is not a load you may lift. 2. 25 ÷ 5 = 5.0 t. 3. 4.75 t, the weakest item. if the crane load chart at the radius allows less, the crane's capacity becomes the limit. 4. it is a design margin for wear, shock loading, uneven load share and uncertainty. lifting above the wll removes that protection. next lesson lesson 05: units — kg, tonnes and kn. we look at how loads are written in kilograms, tonnes and kilonewtons, and the simple conversion 1 t ≈ 9.81 kn. prefer a quick recap? watch the lesson 04 short on youtube. this article is general educational guidance for beginners and is not a substitute for your company procedures, the lift plan, the crane manufacturer's instructions, applicable regulations or the advice of a competent person. always follow your company procedures, local regulations, and approved lift plan."
+  },
+  {
    "slug": "lesson-03-who-does-what-on-a-lift",
    "title": "Lesson 03: Who Does What on a Lift? The Five Key Lifting Roles",
    "url": "/insights/lesson-03-who-does-what-on-a-lift/",
