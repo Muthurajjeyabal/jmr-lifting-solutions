@@ -88,7 +88,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 04: SWL, WLL, MBL and safety factor explained.** We look at what each of these numbers means, how they relate to each other, and why the breaking load is never a load you may lift.
+**[Lesson 04: SWL, WLL, MBL and safety factor explained](/insights/lesson-04-swl-wll-mbl-safety-factor/).** We look at what each of these numbers means, how they relate to each other, and why the breaking load is never a load you may lift.
 
 Prefer a quick recap? [Watch the Lesson 03 Short on YouTube](https://www.youtube.com/watch?v=r27jOB0HDMw).
 

@@ -93,9 +93,15 @@
   <!-- insights:start -->
   <url>
     <loc>https://jmrlifting.com/insights/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jmrlifting.com/insights/lesson-04-swl-wll-mbl-safety-factor/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jmrlifting.com/insights/lesson-03-who-does-what-on-a-lift/</loc>
