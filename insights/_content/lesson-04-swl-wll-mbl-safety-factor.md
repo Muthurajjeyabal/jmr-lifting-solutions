@@ -99,7 +99,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 05: Units — kg, tonnes and kN.** We look at how loads are written in kilograms, tonnes and kilonewtons, and the simple conversion 1 t ≈ 9.81 kN.
+**[Lesson 05: Units — kg, tonnes and kN](/insights/lesson-05-units-kg-tonnes-kn/).** We look at how loads are written in kilograms, tonnes and kilonewtons, and the simple conversion 1 t ≈ 9.81 kN.
 
 Prefer a quick recap? [Watch the Lesson 04 Short on YouTube](https://www.youtube.com/watch?v=t04FFNblVls).
 

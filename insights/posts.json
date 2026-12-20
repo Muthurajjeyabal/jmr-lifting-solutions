@@ -27,6 +27,29 @@
  ],
  "posts": [
   {
+   "slug": "lesson-05-units-kg-tonnes-kn",
+   "title": "Lesson 05: Units — kg, Tonnes and kN Explained",
+   "url": "/insights/lesson-05-units-kg-tonnes-kn/",
+   "date": "2026-12-20",
+   "category": "Lifting Safety & Best Practices",
+   "category_slug": "lifting-safety-best-practices",
+   "type": "technical",
+   "excerpt": "Lesson 5 of 66 in the JMR A–Z Lifting & Rigging course. How loads are written in kilograms, metric tonnes and kilonewtons, how to convert between them, and why the unit must be checked before every lift.",
+   "image": "/insights/img/lesson-05-units-kg-tonnes-kn.svg",
+   "tags": [
+    "units",
+    "kg",
+    "tonnes",
+    "kN",
+    "mass vs force",
+    "unit conversion",
+    "lifting course",
+    "lesson 05"
+   ],
+   "read_min": 5,
+   "text": "lesson 5 of 66 in the jmr a–z lifting & rigging course. module 1: basics. ← previous lesson: lesson 04: swl, wll, mbl and safety factor explained in lesson 04 we saw that the weakest item and the crane load chart set the limit of a lift. to compare a load with those limits, every number must be in the same unit . this lesson explains the three units you will see most often: kilograms (kg), metric tonnes (t) and kilonewtons (kn). three units, two different things kilogram (kg). the kilogram is the si unit of mass . mass is the amount of matter in an object. metric tonne (t). one metric tonne is 1,000 kg . it is also a unit of mass. crane load charts and wll markings often use tonnes. unless your procedure says otherwise, \"tonne\" in this course means the metric tonne. kilonewton (kn). the newton (n) is the si unit of force , and 1 kn = 1,000 n. weight is a force: the pull of gravity on a mass. many load cells and lifting point certificates state loads in kn. mass vs force: the key relationship the link between mass and weight is newton's second law: f = m × g where f is weight in newtons, m is mass in kg, and g is the acceleration due to gravity, taken as 9.81 m/s² . so a mass of 1,000 kg (1 t) has a weight of 1,000 × 9.81 = 9,810 n = 9.81 kn . 1 t = 1,000 kg = 9.81 kn 1 kn ≈ 0.102 t (1,000 ÷ 9.81 = 101.9 kg) quick check: 1 t is just under 10 kn . worked examples example 1: kg to tonnes. a subsea valve skid has a mass of 4,500 kg . divide by 1,000: 4,500 ÷ 1,000 = 4.5 t . example 2: kn to tonnes. a padeye is rated 150 kn . convert to tonnes: 150 ÷ 9.81 = 15.29 t . for a capacity, round conservatively down , so use 15.2 t . a quick field check divides by 10 instead: 150 ÷ 10 = 15.0 t , which is on the safe side because dividing by a bigger number gives a smaller result. example 3: tonnes to kn. a deck module has a mass of 12.5 t . convert to kn: 12.5 × 9.81 = 122.63 kn . when you compare a load with a limit given in kn, round the load up , so use 123 kn . the rule behind the rounding: round a capacity down, and round a load up. common mistake to avoid: which \"ton\"? the word \"ton\" does not always mean 1,000 kg: metric tonne (t): 1,000 kg. us short ton: 2,000 lb ≈ 907.2 kg , about 9.3% smaller than a metric tonne. uk long ton: 2,240 lb ≈ 1,016 kg , slightly larger than a metric tonne. suppose a crane or accessory from the united states is rated 50 us short tons . that is 50 × 0.9072 = 45.36 t (about 45.4 t). if someone treats the rating as 50 metric tonnes and lifts a 50 t load, the equipment is overloaded by about 4.6 t . always check which ton a drawing, certificate or load chart uses. unit conversion table from to multiply or divide by example kg t ÷ 1,000 4,500 kg = 4.5 t t kg × 1,000 12.5 t = 12,500 kg t kn × 9.81 12.5 t = 122.6 kn kn t ÷ 9.81 150 kn = 15.29 t kn kg × 101.9 10 kn ≈ 1,019 kg us short ton t × 0.9072 50 short tons = 45.36 t uk long ton t × 1.016 10 long tons = 10.16 t lb kg × 0.4536 2,000 lb ≈ 907.2 kg pre lift unit check checklist [ ] the unit of the load mass or weight is written down (kg, t or kn), taken from the drawing, marking or certificate. [ ] the units of the crane load chart and every sling, shackle and lifting point rating are known. [ ] any \"ton\" or \"tonne\" has been confirmed as metric, us short or uk long. [ ] all values have been converted to one unit before they are compared. [ ] capacities were rounded down and loads were rounded up. [ ] the converted values are written in the lift plan with their units. if anything is unclear, stop and ask the lift supervisor or appointed person . tools: jmr lifting calculator on google play and jmr liftpro. quick quiz try these before reading the answers. 1. which of kg, t and kn are units of mass, and which is a unit of force? 2. a load has a mass of 4,500 kg. what is it in tonnes? 3. a lifting point is rated 150 kn. what is this in tonnes, rounded conservatively? 4. a load chart is marked 50 us short tons. what is this in metric tonnes, and why does it matter? answers 1. kg and t are units of mass; kn is a unit of force. 2. 4,500 ÷ 1,000 = 4.5 t. 3. 150 ÷ 9.81 = 15.29 t, rounded down to 15.2 t (or 15.0 t using the quick ÷ 10 check). 4. 50 × 0.9072 = 45.36 t. treating 50 short tons as 50 metric tonnes would overstate the capacity by about 4.6 t. next lesson lesson 06: load estimation methods. we look at how to find the weight of a load from drawings, markings, certificates, a load cell and calculation. prefer a quick recap? watch the lesson 05 short on youtube. this article is general educational guidance for beginners and is not a substitute for your company procedures, the lift plan, the crane manufacturer's instructions, applicable regulations or the advice of a competent person. always follow your company procedures, crane load charts, and approved lift plan."
+  },
+  {
    "slug": "lesson-04-swl-wll-mbl-safety-factor",
    "title": "Lesson 04: SWL, WLL, MBL and Safety Factor Explained",
    "url": "/insights/lesson-04-swl-wll-mbl-safety-factor/",
