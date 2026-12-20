@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Load cell display reading 15.29 t and 150.0 kN beside three conversion cards: 4,500 kg = 4.5 t, 150 kN = 15.2 t and 12.5 t = 123 kN; 1 t = 1,000 kg = 9.81 kN">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0f2a4a"/>
+<stop offset="1" stop-color="#071628"/>
+</linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#8d99a8"/>
+<stop offset="0.5" stop-color="#e3e8ee"/>
+<stop offset="1" stop-color="#7c8796"/>
+</linearGradient>
+<linearGradient id="pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#f2d27a"/>
+<stop offset="1" stop-color="#b8912f"/>
+</linearGradient>
+<linearGradient id="lcd" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#04101f"/>
+<stop offset="1" stop-color="#0a2340"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M40 0H0V40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+</pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="0" y="0" width="1200" height="6" fill="#d4af37"/>
+<g font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" fill="#f1efe9">
+<text x="48" y="52" font-size="15" letter-spacing="3" fill="#d4af37">LIFTING COURSE · LESSON 05 OF 66</text>
+<text x="48" y="104" font-size="36" font-weight="700">Units: kg · tonnes · kN</text>
+<text x="48" y="140" font-size="20" fill="#f1efe9">1 t = 1,000 kg = <tspan fill="#d4af37" font-weight="700">9.81 kN</tspan>&#160;&#160;·&#160;&#160;1 kN ≈ <tspan fill="#34d399" font-weight="700">0.102 t</tspan></text>
+
+<!-- load cell -->
+<g stroke-linejoin="round">
+<!-- top eye -->
+<circle cx="250" cy="196" r="26" fill="none" stroke="#5c6675" stroke-width="18"/>
+<circle cx="250" cy="196" r="26" fill="none" stroke="url(#steel)" stroke-width="13"/>
+<rect x="238" y="216" width="24" height="22" fill="url(#steel)" stroke="#5c6675" stroke-width="2"/>
+<!-- body -->
+<rect x="120" y="236" width="260" height="190" rx="18" fill="url(#steel)" stroke="#5c6675" stroke-width="3"/>
+<rect x="140" y="258" width="220" height="146" rx="10" fill="url(#lcd)" stroke="#d4af37" stroke-width="2.5"/>
+<text x="250" y="284" font-size="13" letter-spacing="3" text-anchor="middle" fill="#d4af37">LOAD CELL</text>
+<text x="250" y="330" font-size="40" font-weight="700" text-anchor="middle" fill="#34d399">15.29 t</text>
+<text x="250" y="372" font-size="30" font-weight="700" text-anchor="middle" fill="#f2d27a">150.0 kN</text>
+<circle cx="160" cy="388" r="5" fill="#d4af37"/>
+<circle cx="340" cy="388" r="5" fill="#10b981"/>
+<!-- bottom eye -->
+<rect x="238" y="424" width="24" height="22" fill="url(#steel)" stroke="#5c6675" stroke-width="2"/>
+<circle cx="250" cy="470" r="26" fill="none" stroke="#5c6675" stroke-width="18"/>
+<circle cx="250" cy="470" r="26" fill="none" stroke="url(#steel)" stroke-width="13"/>
+</g>
+<text x="250" y="530" font-size="17" text-anchor="middle" fill="rgba(241,239,233,0.8)">150 kN ÷ 9.81 = 15.29 t</text>
+<text x="250" y="554" font-size="15" text-anchor="middle" fill="rgba(241,239,233,0.6)">round capacity down → 15.2 t</text>
+
+<!-- conversion cards -->
+<g>
+<rect x="470" y="180" width="682" height="104" rx="12" fill="#0a1f38" stroke="rgba(212,175,55,0.55)" stroke-width="1.5"/>
+<rect x="470" y="180" width="8" height="104" rx="4" fill="#d4af37"/>
+<text x="500" y="214" font-size="15" letter-spacing="2" fill="#d4af37">kg → t</text>
+<text x="500" y="258" font-size="30" font-weight="700" fill="#f1efe9">4,500 kg</text>
+<text x="700" y="256" font-size="30" fill="#d4af37">→</text>
+<text x="760" y="258" font-size="30" font-weight="700" fill="#34d399">4.5 t</text>
+<text x="1130" y="256" font-size="16" text-anchor="end" fill="rgba(241,239,233,0.65)">÷ 1,000</text>
+
+<rect x="470" y="300" width="682" height="104" rx="12" fill="#0a1f38" stroke="rgba(212,175,55,0.55)" stroke-width="1.5"/>
+<rect x="470" y="300" width="8" height="104" rx="4" fill="#10b981"/>
+<text x="500" y="334" font-size="15" letter-spacing="2" fill="#d4af37">kN → t</text>
+<text x="500" y="378" font-size="30" font-weight="700" fill="#f1efe9">150 kN</text>
+<text x="700" y="376" font-size="30" fill="#d4af37">→</text>
+<text x="760" y="378" font-size="30" font-weight="700" fill="#34d399">15.2 t</text>
+<text x="1130" y="376" font-size="16" text-anchor="end" fill="rgba(241,239,233,0.65)">÷ 9.81, round down</text>
+
+<rect x="470" y="420" width="682" height="104" rx="12" fill="#0a1f38" stroke="rgba(212,175,55,0.55)" stroke-width="1.5"/>
+<rect x="470" y="420" width="8" height="104" rx="4" fill="#f2d27a"/>
+<text x="500" y="454" font-size="15" letter-spacing="2" fill="#d4af37">t → kN</text>
+<text x="500" y="498" font-size="30" font-weight="700" fill="#f1efe9">12.5 t</text>
+<text x="700" y="496" font-size="30" fill="#d4af37">→</text>
+<text x="760" y="498" font-size="30" font-weight="700" fill="#f2d27a">123 kN</text>
+<text x="1130" y="496" font-size="16" text-anchor="end" fill="rgba(241,239,233,0.65)">× 9.81, round up</text>
+</g>
+
+<text x="48" y="585" font-size="16" fill="rgba(241,239,233,0.8)">kg and t are mass. kN is force. Put every number in the same unit before you compare.</text>
+<text x="1152" y="612" font-size="13" letter-spacing="2" text-anchor="end" fill="rgba(241,239,233,0.55)">JMR LIFTING SOLUTIONS &amp; ENGINEERING · ILLUSTRATION</text>
+</g>
+</svg>
