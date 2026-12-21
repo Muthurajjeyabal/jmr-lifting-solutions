@@ -112,7 +112,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 06: Load estimation methods.** We look at how to find the weight of a load from drawings, markings, certificates, a load cell and calculation.
+**[Lesson 06: Load Estimation Methods](/insights/lesson-06-load-estimation-methods/).** We look at how to find the weight of a load from drawings, markings, certificates, a load cell and calculation.
 
 Prefer a quick recap? [Watch the Lesson 05 Short on YouTube](https://www.youtube.com/watch?v=bptv30x05tQ).
 
