@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Calculate weight from dimensions: Weight equals Volume times Density. Carbon steel 7.85 t/m3, reinforced concrete 2.5 t/m3, aluminium 2.7 t/m3, water 1.0 t/m3. Worked steel plate example: 3.0 m x 2.0 m x 25 mm = 0.15 m3 x 7.85 = 1.18 tonnes. Common mistake: 25 mm vs 250 mm is a 10x weight error.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#11162a"/>
+  <stop offset="1" stop-color="#070b17"/>
+</linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#16213e"/>
+  <stop offset="1" stop-color="#0c1428"/>
+</linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="rgba(255,112,42,0.08)" stroke-width="1"/>
+</pattern>
+</defs>
+
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="0" y="0" width="1200" height="6" fill="#d4af37"/>
+
+<g font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" fill="#f1efe9">
+  <text x="48" y="52" font-size="15" letter-spacing="3" fill="#d4af37">LIFTING COURSE · LESSON 07 OF 66</text>
+  <text x="48" y="100" font-size="34" font-weight="700">Calculate Weight from Dimensions</text>
+  <text x="48" y="136" font-size="19" fill="#47f590">Weight = Volume × Density  ·  Steel = 7.85 t/m³  ·  Convert mm → m first</text>
+</g>
+
+<!-- Left: Isometric Rolled Steel Plate + Laser Dimension Rails -->
+<g transform="translate(48,166)">
+  <rect x="0" y="0" width="520" height="416" rx="16" fill="url(#card)" stroke="#ff702a" stroke-width="2.5"/>
+  <text x="26" y="38" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="15" font-weight="700" fill="#ff702a">WORKED EXAMPLE 1 · SOLID STEEL PLATE</text>
+
+  <!-- Timber dunnage skids -->
+  <polygon points="95,252 140,240 245,278 200,290" fill="#5a3b1b" stroke="#a67238" stroke-width="1.5"/>
+  <polygon points="270,206 315,194 420,232 375,244" fill="#5a3b1b" stroke="#a67238" stroke-width="1.5"/>
+
+  <!-- Isometric Steel Plate (3.0 m x 2.0 m x 25 mm) -->
+  <!-- Top face -->
+  <polygon points="78,195 305,134 452,188 225,249" fill="rgba(168,184,204,0.28)" stroke="#d0dceb" stroke-width="2.5"/>
+  <!-- Front-left thickness edge -->
+  <polygon points="78,195 225,249 225,266 78,212" fill="rgba(100,118,144,0.42)" stroke="#d0dceb" stroke-width="2"/>
+  <!-- Front-right thickness edge -->
+  <polygon points="225,249 452,188 452,205 225,266" fill="rgba(70,86,112,0.50)" stroke="#d0dceb" stroke-width="2"/>
+
+  <!-- Laser dimension rails -->
+  <!-- Length 3.0 m -->
+  <line x1="232" y1="286" x2="460" y2="224" stroke="#ff702a" stroke-width="3"/>
+  <text x="355" y="280" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="16" font-weight="700" fill="#ff702a">L = 3.0 m</text>
+  <!-- Width 2.0 m -->
+  <line x1="65" y1="230" x2="212" y2="284" stroke="#47f590" stroke-width="3"/>
+  <text x="64" y="282" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="16" font-weight="700" fill="#47f590">W = 2.0 m</text>
+  <!-- Thickness 25 mm -->
+  <line x1="468" y1="186" x2="468" y2="207" stroke="#d4af37" stroke-width="3.5"/>
+  <text x="412" y="168" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="14" font-weight="700" fill="#d4af37">T = 25 mm</text>
+
+  <!-- Calculation readout box -->
+  <rect x="24" y="308" width="472" height="86" rx="10" fill="rgba(7,11,23,0.82)" stroke="#d4af37" stroke-width="1.8"/>
+  <g font-family="'JetBrains Mono',ui-monospace,Menlo,monospace">
+    <text x="42" y="338" font-size="15" fill="#9bd8ff">V = 3.0 × 2.0 × 0.025 m  =  0.15 m³</text>
+    <text x="42" y="372" font-size="22" font-weight="700" fill="#d4af37">W = 0.15 × 7.85 = 1.18 tonnes</text>
+  </g>
+</g>
+
+<!-- Right Top: 4 Key Material Densities -->
+<g transform="translate(596,166)">
+  <rect x="0" y="0" width="556" height="224" rx="16" fill="url(#card)" stroke="#47f590" stroke-width="2.2"/>
+  <text x="26" y="36" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="15" font-weight="700" fill="#47f590">KEY MATERIAL DENSITIES (t/m³)</text>
+
+  <g font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="17">
+    <rect x="24" y="54" width="508" height="34" rx="8" fill="rgba(255,112,42,0.16)" stroke="#ff702a" stroke-width="1.2"/>
+    <text x="40" y="77" fill="#f1efe9" font-weight="700">Carbon Steel</text>
+    <text x="514" y="77" text-anchor="end" fill="#ff702a" font-weight="700">7.85 t/m³</text>
+
+    <rect x="24" y="96" width="508" height="34" rx="8" fill="rgba(212,175,55,0.14)" stroke="#d4af37" stroke-width="1.2"/>
+    <text x="40" y="119" fill="#f1efe9" font-weight="700">Reinforced Concrete</text>
+    <text x="514" y="119" text-anchor="end" fill="#d4af37" font-weight="700">2.50 t/m³</text>
+
+    <rect x="24" y="138" width="508" height="34" rx="8" fill="rgba(208,220,235,0.10)" stroke="#b8c9de" stroke-width="1.2"/>
+    <text x="40" y="161" fill="#f1efe9">Aluminium</text>
+    <text x="514" y="161" text-anchor="end" fill="#d0dceb" font-weight="700">2.70 t/m³</text>
+
+    <rect x="24" y="180" width="508" height="34" rx="8" fill="rgba(46,194,255,0.10)" stroke="#2ec2ff" stroke-width="1.2"/>
+    <text x="40" y="203" fill="#f1efe9">Fresh Water (seawater 1.025)</text>
+    <text x="514" y="203" text-anchor="end" fill="#2ec2ff" font-weight="700">1.00 t/m³</text>
+  </g>
+</g>
+
+<!-- Right Bottom: Common Mistake Warning -->
+<g transform="translate(596,412)">
+  <rect x="0" y="0" width="556" height="170" rx="16" fill="rgba(68,14,22,0.72)" stroke="#ff3d4d" stroke-width="2.5"/>
+  <text x="26" y="36" font-family="'JetBrains Mono',ui-monospace,Menlo,monospace" font-size="15" font-weight="700" fill="#ff5c6a">COMMON MISTAKE · mm vs m DECIMAL ERROR</text>
+  <g font-family="'JetBrains Mono',ui-monospace,Menlo,monospace">
+    <text x="26" y="76" font-size="18" fill="#47f590">25 mm   = 0.025 m  →   1.18 t</text>
+    <text x="26" y="108" font-size="18" font-weight="700" fill="#ff5c6a">250 mm  = 0.250 m  →  11.80 t  (10× heavier!)</text>
+    <text x="26" y="146" font-size="15" fill="#d4af37">Always divide mm ÷ 1,000 and add 10–20% contingency.</text>
+  </g>
+</g>
+</svg>

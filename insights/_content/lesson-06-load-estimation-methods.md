@@ -119,7 +119,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 07: Calculate weight from dimensions.** We calculate the weight of a load from its size, using steel density **7.85 t/m³**.
+**[Lesson 07: Calculate Weight from Dimensions](/insights/lesson-07-calculate-weight-from-dimensions/).** We calculate the weight of a load from its size, using steel density **7.85 t/m³**.
 
 Prefer a quick recap? [Watch the Lesson 06 Short on YouTube](https://www.youtube.com/watch?v=zX4T_X8XY7g).
 
