@@ -113,6 +113,8 @@ Try these before reading the answers.
 
 **Lesson 08: Centre of gravity — which sling takes more load.** We calculate how an offset centre of gravity shifts load unevenly between two slings (already live on YouTube: [Watch Lesson 08](https://www.youtube.com/watch?v=a7KWTKM1qig)).
 
+Then: **[Lesson 09: Total Hook Load = Load + Rigging + Hook Block](/insights/lesson-09-total-hook-load/).** We add the rigging gear and the hook block to the net load before checking the crane load chart.
+
 Prefer a quick recap? [Watch the Lesson 07 Short on YouTube](https://www.youtube.com/watch?v=MmpIyGLMT7U).
 
 > This article is general educational guidance for beginners and is not a substitute for your company procedures, the lift plan, the crane manufacturer's instructions, applicable regulations or the advice of a competent person. Always follow your company procedures, crane load charts, and approved lift plan.

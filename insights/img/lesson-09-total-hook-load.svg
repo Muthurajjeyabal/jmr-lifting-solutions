@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Lesson 09: Total Hook Load equals Net Load plus Rigging Gear plus Hook Block. Worked offshore pump skid example: 14.0 t net plus 1.30 t rigging plus 0.95 t hook block equals 16.25 t (round up to 16.3 t), which is 101.6% overload on a 16.0 t crane chart.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#071e24"/>
+    <stop offset="55%" stop-color="#081426"/>
+    <stop offset="100%" stop-color="#050b16"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0e2238"/>
+    <stop offset="100%" stop-color="#091526"/>
+  </linearGradient>
+  <linearGradient id="lmiFill" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0%" stop-color="#19f0a8"/>
+    <stop offset="72%" stop-color="#19f0a8"/>
+    <stop offset="86%" stop-color="#ffc740"/>
+    <stop offset="100%" stop-color="#ff3847"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#19f0a8" stroke-opacity="0.07" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+
+<!-- Outer subtle frame -->
+<rect x="20" y="20" width="1160" height="590" rx="20" fill="none" stroke="#19f0a8" stroke-opacity="0.28" stroke-width="2"/>
+
+<!-- LEFT COLUMN: Title + Formula + Worked Breakdown -->
+<rect x="52" y="48" width="380" height="36" rx="18" fill="#0d2a34" stroke="#19f0a8" stroke-width="1.5"/>
+<text x="242" y="71" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#19f0a8" text-anchor="middle" letter-spacing="1.5">LESSON 09 / 66  ·  MODULE 1: BASICS</text>
+
+<text x="52" y="144" font-family="DejaVu Sans, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">Total Hook Load</text>
+<text x="52" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffc740">Gross Load = Net Load + Rigging + Hook Block</text>
+
+<!-- Worked Example Card -->
+<rect x="52" y="208" width="585" height="278" rx="16" fill="url(#card)" stroke="#19f0a8" stroke-opacity="0.55" stroke-width="2"/>
+<text x="78" y="244" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="800" fill="#ffc740" letter-spacing="1">WORKED EXAMPLE 1: OFFSHORE PUMP SKID</text>
+
+<text x="78" y="284" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#d9f5ec">Net Load (Pump Skid)</text>
+<text x="610" y="284" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="800" fill="#19f0a8" text-anchor="end">14.00 t</text>
+
+<text x="78" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#bfe9f5">Rigging (0.85 beam + 0.35 sling + 0.10 shackles)</text>
+<text x="610" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="800" fill="#14d1e8" text-anchor="end">+ 1.30 t</text>
+
+<text x="78" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" fill="#e2e8f0">Hook Block (Multi-Sheave)</text>
+<text x="610" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="800" fill="#ffffff" text-anchor="end">+ 0.95 t</text>
+
+<line x1="78" y1="376" x2="610" y2="376" stroke="#ffc740" stroke-opacity="0.55" stroke-width="2"/>
+
+<text x="78" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="800" fill="#ffc740">Total Hook Load (Round up → 16.3 t)</text>
+<text x="610" y="410" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffc740" text-anchor="end">16.25 t</text>
+
+<!-- Overload Alert Pill -->
+<rect x="78" y="428" width="532" height="42" rx="10" fill="#3a0d16" stroke="#ff3847" stroke-width="2"/>
+<text x="344" y="455" font-family="DejaVu Sans, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#ff5c6a" text-anchor="middle">vs 16.0 t Chart → 101.6% OVERLOAD! (14 t looked safe)</text>
+
+<!-- Bottom Bar: Example 2 + Brand -->
+<rect x="52" y="506" width="585" height="68" rx="12" fill="#0b1b2e" stroke="#14d1e8" stroke-opacity="0.45" stroke-width="1.5"/>
+<text x="76" y="533" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#14d1e8">EXAMPLE 2 (22 t GIRDER): +1.8 t beam +0.4 t slings +1.2 t block = 25.4 t</text>
+<text x="76" y="557" font-family="DejaVu Sans, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">3.4 t extra (&gt;15%) · Also deduct stowed jib, rooster sheave &amp; hoist rope per chart</text>
+
+<!-- RIGHT COLUMN: Exploded Vertical Gross-Load Stack + 3D-style LMI Capacity Gauge -->
+<rect x="668" y="48" width="480" height="526" rx="18" fill="#071624" stroke="#19f0a8" stroke-opacity="0.35" stroke-width="1.5"/>
+<text x="908" y="80" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#19f0a8" text-anchor="middle" letter-spacing="1.5">EXPLODED GROSS-LOAD STACK &amp; LMI GAUGE</text>
+
+<!-- Hoist Wire Ropes -->
+<line x1="802" y1="96" x2="802" y2="132" stroke="#94a3b8" stroke-width="3"/>
+<line x1="816" y1="96" x2="816" y2="132" stroke="#94a3b8" stroke-width="3"/>
+<line x1="830" y1="96" x2="830" y2="132" stroke="#94a3b8" stroke-width="3"/>
+
+<!-- Tier 1: Dark Steel Multi-Sheave Hook Block Housing (NO yellow hook) -->
+<rect x="782" y="132" width="68" height="72" rx="10" fill="#1e293b" stroke="#64748b" stroke-width="2.5"/>
+<circle cx="816" cy="164" r="18" fill="#0f172a" stroke="#19f0a8" stroke-width="2.5"/>
+<circle cx="816" cy="164" r="5" fill="#ffc740"/>
+<rect x="802" y="204" width="28" height="16" rx="4" fill="#334155" stroke="#94a3b8" stroke-width="2"/>
+<text x="868" y="162" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff">Hook Block</text>
+<text x="868" y="182" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffc740">0.95 t</text>
+
+<!-- Top Bridle Slings -->
+<circle cx="816" cy="230" r="9" fill="none" stroke="#ffc740" stroke-width="3"/>
+<line x1="810" y1="237" x2="722" y2="292" stroke="#ffc740" stroke-width="3"/>
+<line x1="822" y1="237" x2="910" y2="292" stroke="#ffc740" stroke-width="3"/>
+
+<!-- Tier 2: Spreader Beam + 4-Leg Wire Rope Slings & Shackles -->
+<rect x="708" y="292" width="216" height="24" rx="6" fill="#0d3b4c" stroke="#14d1e8" stroke-width="2.5"/>
+<rect x="712" y="286" width="16" height="36" rx="3" fill="#3a2f12" stroke="#ffc740" stroke-width="2"/>
+<rect x="904" y="286" width="16" height="36" rx="3" fill="#3a2f12" stroke="#ffc740" stroke-width="2"/>
+<line x1="720" y1="322" x2="706" y2="394" stroke="#14d1e8" stroke-width="2.5"/>
+<line x1="720" y1="322" x2="740" y2="394" stroke="#14d1e8" stroke-width="2.5"/>
+<line x1="912" y1="322" x2="892" y2="394" stroke="#14d1e8" stroke-width="2.5"/>
+<line x1="912" y1="322" x2="926" y2="394" stroke="#14d1e8" stroke-width="2.5"/>
+<text x="816" y="362" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="800" fill="#14d1e8" text-anchor="middle">Rigging: 1.30 t</text>
+
+<!-- Tier 3: Offshore Pump Skid -->
+<rect x="694" y="400" width="244" height="106" rx="8" fill="#0e2a2c" stroke="#19f0a8" stroke-width="2.5"/>
+<!-- Motor + Pump silhouettes inside skid -->
+<rect x="714" y="424" width="84" height="44" rx="6" fill="#183d46" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="836" cy="444" r="24" fill="#12473b" stroke="#19f0a8" stroke-width="2.5"/>
+<rect x="876" y="418" width="44" height="58" rx="4" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+<rect x="694" y="482" width="244" height="24" rx="4" fill="#163a3e" stroke="#19f0a8" stroke-width="2"/>
+<text x="816" y="532" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" fill="#19f0a8" text-anchor="middle">Net Load (Pump Skid): 14.00 t</text>
+
+<!-- Vertical LMI Capacity Gauge Bar on far right -->
+<rect x="1032" y="128" width="66" height="378" rx="10" fill="#0a1929" stroke="#14d1e8" stroke-width="2"/>
+<!-- Fill bar reaching 101.6% -->
+<rect x="1042" y="148" width="46" height="348" rx="6" fill="url(#lmiFill)"/>
+<!-- 100% Capacity Red Limit Line -->
+<line x1="1016" y1="168" x2="1116" y2="168" stroke="#ff3847" stroke-width="3.5"/>
+<text x="1065" y="118" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#ff5c6a" text-anchor="middle">101.6%</text>
+<text x="1012" y="173" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="800" fill="#ff5c6a" text-anchor="end">100%</text>
+<text x="1012" y="218" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#19f0a8" text-anchor="end">87.5%</text>
+<text x="1065" y="532" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffc740" text-anchor="middle">LMI BAR</text>
+
+<!-- Footer brand -->
+<text x="1148" y="600" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#94a3b8" text-anchor="end">JMR Lifting Solutions  ·  jmrlifting.com</text>
+</svg>
