@@ -121,7 +121,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 10: Sling types — wire rope, chain, webbing and roundsling.** We look at the main sling types, their features and where each one is used.
+**[Lesson 10: Sling Types — Wire Rope, Chain, Webbing and Roundsling](/insights/lesson-10-sling-types/).** We look at the main sling types, their features and where each one is used.
 
 Prefer a quick recap? [Watch the Lesson 09 Short on YouTube](https://www.youtube.com/watch?v=RENAcjXqfR8).
 
