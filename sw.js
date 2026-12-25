@@ -8,7 +8,7 @@
    - Third-party (Uploadcare, Formspree, GA, GSAP CDN) → network only, never cached
 */
 
-const VERSION = 'jmr-v36-lesson10';
+const VERSION = 'jmr-v37-lesson12';
 const SHELL_CACHE = `jmr-shell-${VERSION}`;
 const RUNTIME_CACHE = `jmr-runtime-${VERSION}`;
 const FONT_CACHE = `jmr-fonts-${VERSION}`;
