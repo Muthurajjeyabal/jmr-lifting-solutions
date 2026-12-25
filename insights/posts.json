@@ -27,6 +27,30 @@
  ],
  "posts": [
   {
+   "slug": "lesson-12-hitches-mode-factors",
+   "title": "Lesson 12: Hitches — Straight, Choke, Basket and Mode Factors",
+   "url": "/insights/lesson-12-hitches-mode-factors/",
+   "date": "2026-12-25",
+   "category": "Lifting Safety & Best Practices",
+   "category_slug": "lifting-safety-best-practices",
+   "type": "technical",
+   "excerpt": "Lesson 12 of 66 in the JMR A–Z Lifting & Rigging course. How the hitch changes the load a sling can carry: straight M = 1.0, choke M = 0.8 and basket M = 2.0, worked on a 2.0 t green polyester sling.",
+   "image": "/insights/img/lesson-12-hitches-mode-factors.svg",
+   "tags": [
+    "sling hitches",
+    "mode factor",
+    "straight hitch",
+    "choke hitch",
+    "basket hitch",
+    "sling WLL",
+    "EN 1492",
+    "lifting course",
+    "lesson 12"
+   ],
+   "read_min": 5,
+   "text": "lesson 12 of 66 in the jmr a–z lifting & rigging course. module 2: lifting accessories. ← previous lesson: lesson 10: sling types — wire rope, chain, webbing and roundsling lesson 11 (how to read a sling tag and wll) is on youtube: watch lesson 11. now we look at how the sling is attached to the load . the same sling can carry different loads depending on the hitch . the wll on the tag is normally the straight (vertical) lift wll. every other hitch changes it. the figures follow en 1492 for polyester slings. always check the wll table on the sling's own label; wire rope and chain have their own tables. what is a mode factor? the mode factor (m) converts the straight lift wll into the wll for the hitch used: wll in the hitch = wll straight (vertical) × m our running example is a 2.0 t green polyester sling (en 1492) , with a straight lift wll of 2.0 t . 1. straight (vertical) hitch: m = 1.0 one end of the sling is on the hook and the other end is connected to the load. m = 1.0 → 2.0 t × 1.0 = 2.0 t . the load needs a certified lifting point , such as a lug or pad eye with a shackle. the sling does not wrap around the load, so it gives no grip . 2. choke (choker) hitch: m = 0.8 the sling passes around the load, and one eye is passed through the other before going to the hook, tightening as it lifts. m = 0.8 → 2.0 t × 0.8 = 1.6 t . why is it less? at the choke point, the sling bends sharply back on itself where it passes through the eye or bight. this bend, with the friction and pressure there, adds stress, so the sling is rated lower. the 0.8 factor assumes a choke angle of 120° or more . a tighter choke reduces the capacity further (see lessons 13 and 26). loose pipe bundles: use a double wrap choke , passing the sling twice around the bundle before choking. this helps stop the pipes sliding out. still use the choke rating unless the manufacturer states otherwise. 3. basket (u hitch): m = 2.0, with conditions the sling passes under the load, and both eyes go to the hook. two parts of the sling share the load. vertical, parallel legs: m = 2.0 → 2.0 t × 2.0 = 4.0 t . this applies only when both legs are vertical (0° from vertical) and the bend diameter under the load is adequate (large enough d/d). the load must be balanced. angled basket (en 1492): with both eyes on one hook, the legs usually spread at an angle, measured from vertical . 0°–45° from vertical: m = 1.4 → 2.0 t × 1.4 = 2.8 t . 45°–60° from vertical: m = 1.0 → 2.0 t × 1.0 = 2.0 t . do not use a basket with legs at more than 60° from vertical . comparison summary hitch mode factor m 2.0 t sling wll key condition straight (vertical) 1.0 2.0 t certified lifting point or shackle; no grip on the load choke (choker) 0.8 1.6 t choke angle 120° or more basket, vertical parallel legs 2.0 4.0 t both legs vertical; adequate bend diameter d/d basket, 0°–45° from vertical 1.4 2.8 t angled legs, both eyes on one hook basket, 45°–60° from vertical 1.0 2.0 t not more than 60° from vertical common mistake to avoid assuming a basket is always 4.0 t. with legs angled up to 45° from vertical, the wll is 2.8 t . between 45° and 60° it is only 2.0 t . choking a 2.0 t sling on a 1.9 t pipe. the choke wll is 1.6 t , so the pipe is 0.3 t over: 1.9 ÷ 1.6 ≈ 1.19, about a 19% overload . use another hitch if the lift plan allows, or a sling with a higher choke wll. pre lift hitch checklist [ ] confirm the straight lift wll on the sling label. [ ] identify the hitch: straight, choke or basket. [ ] apply the correct mode factor, including the leg angle for a basket. [ ] check the hitch wll against the load on that sling. [ ] check lifting points, choke angle, bend diameter and edges. [ ] if in doubt, stop and ask the appointed person . tools: jmr lifting calculator on google play and jmr liftpro. quick quiz 1. what is the choke wll of a 2.0 t green polyester sling? 2. a 2.0 t sling is used in a basket with both legs vertical. what is its wll, and what two conditions apply? 3. the same sling is used in a basket with legs at 30° from vertical. what is its wll? 4. can a 2.0 t sling in a choke hitch lift a 1.9 t pipe? answers 1. 2.0 t × 0.8 = 1.6 t , if the choke angle is 120° or more. 2. 2.0 t × 2.0 = 4.0 t . both legs must be vertical , and the bend diameter d/d must be adequate. 3. 30° is between 0° and 45°, so m = 1.4: 2.0 t × 1.4 = 2.8 t . 4. no. the choke wll is 1.6 t, so 1.9 t is about a 19% overload . next lesson lesson 13: sling capacity reduction — angle, choke, edges, temperature and bending. we look at what reduces a sling's capacity. prefer a quick recap? watch the lesson 12 short on youtube. this article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. always follow your company procedures and lift plan."
+  },
+  {
    "slug": "lesson-10-sling-types",
    "title": "Lesson 10: Sling Types — Wire Rope, Chain, Webbing and Roundsling",
    "url": "/insights/lesson-10-sling-types/",

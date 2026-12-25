@@ -134,7 +134,7 @@ Try these before reading the answers.
 
 ## Next lesson
 
-**Lesson 12: Hitches — straight, choke, basket and mode factors.** We look at how the hitch changes the load a sling can carry. (Lesson 11, How to read a sling tag and WLL, is already live on YouTube: [Watch Lesson 11](https://www.youtube.com/watch?v=HJ1XN5YWy_Q).)
+**[Lesson 12: Hitches — Straight, Choke, Basket and Mode Factors](/insights/lesson-12-hitches-mode-factors/).** We look at how the hitch changes the load a sling can carry. (Lesson 11, How to read a sling tag and WLL, is already live on YouTube: [Watch Lesson 11](https://www.youtube.com/watch?v=HJ1XN5YWy_Q).)
 
 Prefer a quick recap? [Watch the Lesson 10 Short on YouTube](https://www.youtube.com/watch?v=NzfwxguhWmc).
 
