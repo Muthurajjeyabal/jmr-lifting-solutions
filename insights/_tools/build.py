@@ -557,6 +557,15 @@ def build_article(p, posts):
     </div>
   </article>
 
+  <aside class="ins-liftpro" aria-labelledby="insLiftproTitle">
+    <div class="ins-liftpro__text">
+      <span class="ins-liftpro__eyebrow">JMR LiftPro &middot; online lift plan tool</span>
+      <h2 id="insLiftproTitle">Want to calculate sling tension, DAF, and export lift plan PDFs online? Try JMR LiftPro</h2>
+      <p>Crane capacity, rigging and sling checks, offshore DAF and ground bearing in one web app. Free to start; Certificate Register is part of Pro.</p>
+    </div>
+    <a class="ins-liftpro__btn" href="https://liftplan.jmrlifting.com/" target="_blank" rel="noopener">Open JMR LiftPro &rarr;</a>
+  </aside>
+
   <section class="ins-cta">
     <h2>Need Lifting Engineering Support? Contact JMR Lifting Solutions.</h2>
     <p>Lift plans, rigging calculations and crane documentation, prepared for review and approval by your own Appointed Person. Fixed quote after scope confirmation. A free 15-minute technical discussion is available first; detailed calculations and deliverables are paid services.</p>

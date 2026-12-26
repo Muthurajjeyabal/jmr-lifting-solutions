@@ -180,6 +180,18 @@
   html.tg-locked .tg-dl .dl-card__cta { display: inline-block; align-self: flex-start; margin-top: 10px; padding: 10px 16px; border-radius: 999px; background: rgba(255,255,255,0.08); color: rgba(234,231,224,0.6); border: 1px solid rgba(255,255,255,0.14); cursor: pointer; }
   html.tg-locked .tg-dl .dl-card__cta::before { content: none; }
   html:not(.tg-locked) .tg-dl .dl-card__cta { display: inline-block; align-self: flex-start; margin-top: 10px; padding: 10px 16px; border-radius: 999px; background: #ff6a1a; color: #0a0a0b; font-weight: 600; }
+  /* JMR LiftPro CTA card */
+  .lp-cta { max-width: 1100px; margin: 56px auto 0; padding: 32px 36px; display: flex; align-items: center; justify-content: space-between; gap: 28px; background: linear-gradient(135deg, rgba(255,106,26,0.12), rgba(255,106,26,0.02)); border: 1px solid rgba(255,106,26,0.4); border-radius: 16px; box-sizing: border-box; }
+  .lp-cta__text { min-width: 0; flex: 1 1 auto; }
+  .lp-cta__eyebrow { display: block; font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #ff6a1a; margin-bottom: 10px; }
+  .lp-cta__title { font-size: clamp(22px, 2.6vw, 30px); line-height: 1.2; letter-spacing: -0.01em; font-weight: 700; margin: 0; max-width: 720px; }
+  .lp-cta__lede { margin: 12px 0 0; font-size: 15px; line-height: 1.6; opacity: 0.8; max-width: 680px; }
+  .lp-cta__btn { flex: 0 0 auto; display: inline-block; padding: 14px 24px; border-radius: 999px; background: #ff6a1a; color: #0a0a0b; font-weight: 700; text-decoration: none; white-space: nowrap; }
+  .lp-cta__btn:hover, .lp-cta__btn:focus-visible { background: #ff853f; }
+  @media (max-width: 760px) {
+    .lp-cta { flex-direction: column; align-items: stretch; margin: 40px 16px 0; padding: 26px 20px; gap: 18px; }
+    .lp-cta__btn { text-align: center; width: 100%; box-sizing: border-box; white-space: normal; }
+  }
 </style>
 <noscript><style>html.tg-locked .dl-grid{display:grid} .tg-gate{display:none}</style></noscript>
 </head>
@@ -376,6 +388,15 @@
       <span class="dl-card__cta" data-label="Get the PDF →">🔒 Enter email to unlock</span>
     </a>
   </div>
+</section>
+
+<section class="lp-cta" id="liftpro-cta" aria-labelledby="lpCtaTitle">
+  <div class="lp-cta__text">
+    <span class="lp-cta__eyebrow">JMR LiftPro &middot; online lift plan tool</span>
+    <h2 class="lp-cta__title" id="lpCtaTitle">Want to calculate sling tension, DAF, and export lift plan PDFs online? Try JMR LiftPro</h2>
+    <p class="lp-cta__lede">Fill in these templates with crane capacity, rigging and sling checks, offshore DAF and ground bearing worked out in one web app. Free to start; Certificate Register is part of Pro.</p>
+  </div>
+  <a class="lp-cta__btn" href="https://liftplan.jmrlifting.com/" target="_blank" rel="noopener">Open JMR LiftPro &rarr;</a>
 </section>
 
 <section class="review-cta" id="get-reviewed">
