@@ -934,7 +934,7 @@
             if (display) {
               const item = document.createElement('div');
               item.style.cssText = 'font-size:12px;color:rgba(234,231,224,0.7);padding:4px 0;font-family:JetBrains Mono, monospace;';
-              item.innerHTML = '✓ ' + info.name + ' (' + Math.round(info.size / 1024) + ' KB)';
+              item.textContent = '✓ ' + info.name + ' (' + Math.round(info.size / 1024) + ' KB)';
               display.appendChild(item);
             }
           });
