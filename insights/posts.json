@@ -27,6 +27,29 @@
  ],
  "posts": [
   {
+   "slug": "lesson-13-sling-capacity-reduction",
+   "title": "Lesson 13: Sling Capacity Reduction — Angle, Choke, Edges, Temperature and Bending",
+   "url": "/insights/lesson-13-sling-capacity-reduction/",
+   "date": "2026-12-26",
+   "category": "Lifting Safety & Best Practices",
+   "category_slug": "lifting-safety-best-practices",
+   "type": "technical",
+   "excerpt": "Lesson 13 of 66 in the JMR A–Z Lifting & Rigging course. Your sling tag says 4 tonnes, but sling angle, choke angle, sharp edges, temperature and bending can cut that capacity, and the reduction factors multiply.",
+   "image": "/insights/img/lesson-13-sling-capacity-reduction.svg",
+   "tags": [
+    "sling capacity",
+    "sling angle",
+    "choke angle",
+    "edge protection",
+    "sling temperature",
+    "D/d ratio",
+    "lifting course",
+    "lesson 13"
+   ],
+   "read_min": 4,
+   "text": "lesson 13 of 66 in the jmr a–z lifting & rigging course. module 2: lifting accessories. ← previous lesson: lesson 12: hitches — straight, choke, basket and mode factors your sling tag says 4 tonnes — but real world lifting conditions can cut that capacity in half . in lesson 12 we saw how hitches change capacity with mode factors. now we look at five real world factors that reduce sling capacity even further: sling angle, choke angle, sharp edges, temperature and bending . the figures below are typical teaching values. always check the manufacturer's instructions and the wll table on the sling's own label, because limits differ between sling types and makers. 1. sling angle when two legs spread apart, each leg carries more tension than half the load. an included angle up to 60° (each leg 60° from horizontal) gives high efficiency . the two leg factor is 1.73 . at 120° included (30° from horizontal), the leg tension doubles and the factor drops from 1.73 to 1.0 . so a two leg sling loses about 42% of its capacity compared with 60° included: 1 − 1.0 ÷ 1.73 ≈ 42% . never exceed 120° included angle without engineering approval. 2. choke angle the standard choke mode factor of 0.8 only holds when the choke angle is 120° or more . a tighter choke squeezes and bends the sling more, so the capacity falls further. choke angle capacity in choke 120° or more 80% (mode factor 0.8) 90°–119° 65% 60°–89° 55% under 60° 40% worked example: a 2.0 t sling in an 80° choke: 2.0 t × 0.55 = 1.1 t — not 1.6 t. 3. sharp edges an unprotected corner with a radius smaller than the sling thickness (or the rope diameter) cuts synthetic fibres and crushes wire rope strands . capacity can be cut by 50% , or the sling can fail suddenly . always fit edge protectors or softeners on sharp or square corners. 4. temperature heat reduces the strength of slings, and each type has its own limit. polyester / nylon synthetics: max 100°c . fibre core wire rope: max 100°c . iwrc steel core wire rope: up to 200°c . grade 80 alloy chain: 100% up to 200°c, 90% at 200–300°c, 75% at 300–400°c, and do not use above 400°c . worked example: a 5.3 t grade 80 chain at 350°c : 5.3 t × 0.75 = 3.98 t — use 3.9 t conservatively. 5. bending (d/d ratio) d is the bend diameter (the pin, shackle or corner the rope bends around) and d is the rope diameter. bending wire rope over a small pin or shackle reduces its strength. d/d of 5:1 drops efficiency to about 75% . d/d of 1:1 cuts capacity to about 50% . summary factor what reduces capacity typical effect sling angle included angle from 60° to 120° two leg factor 1.73 → 1.0 (about 42% loss) choke angle choke tighter than 120° 65%, 55% or 40% sharp edges corner radius smaller than sling thickness up to 50% loss, or sudden failure temperature heat above the sling's limit grade 80 chain 90% or 75%; synthetics max 100°c bending (d/d) small pin or shackle about 75% at 5:1, about 50% at 1:1 common mistake to avoid applying only one reduction factor and forgetting that the factors multiply . a 4.0 t sling with a choke (0.8) and a tight bend (0.75) : 4.0 × 0.8 × 0.75 = 2.4 t — not 3.2 t (which is 4.0 × 0.8 alone). pre lift capacity checklist [ ] read the straight lift wll on the sling label and apply the hitch mode factor. [ ] check the sling angle; keep the included angle at 120° or less. [ ] check the choke angle; reduce the choke rating if it is tighter than 120°. [ ] protect every sharp edge with edge protectors or softeners. [ ] check the temperature against the sling type's limit. [ ] check the bend diameter d/d at pins, shackles and corners. [ ] multiply all the factors that apply, then compare with the load. [ ] if in doubt, stop and ask the appointed person . tools: jmr lifting calculator on google play and jmr liftpro. quick quiz 1. a two leg sling goes from 60° to 120° included angle. what happens to its capacity? 2. a 2.0 t sling is used in an 80° choke. what is its capacity? 3. a 5.3 t grade 80 chain is used at 350°c. what capacity should you use? 4. a 4.0 t sling is choked (0.8) and bent tightly (0.75). what is its capacity? answers 1. the factor drops from 1.73 to 1.0, so the sling loses about 42% of its capacity. 2. 2.0 t × 0.55 = 1.1 t , not 1.6 t. 3. 5.3 t × 0.75 = 3.98 t, so use 3.9 t . 4. 4.0 × 0.8 × 0.75 = 2.4 t , not 3.2 t. next lesson lesson 14: shackles — bow vs dee, pin types and side loading. prefer a quick recap? watch the lesson 13 short on youtube. this article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. always follow your company procedures and lift plan."
+  },
+  {
    "slug": "lesson-12-hitches-mode-factors",
    "title": "Lesson 12: Hitches — Straight, Choke, Basket and Mode Factors",
    "url": "/insights/lesson-12-hitches-mode-factors/",

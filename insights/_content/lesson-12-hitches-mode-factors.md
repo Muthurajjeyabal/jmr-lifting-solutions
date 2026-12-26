@@ -108,7 +108,7 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 ## Next lesson
 
-**Lesson 13: Sling capacity reduction — angle, choke, edges, temperature and bending.** We look at what reduces a sling's capacity.
+**[Lesson 13: Sling capacity reduction — angle, choke, edges, temperature and bending](/insights/lesson-13-sling-capacity-reduction/).** We look at what reduces a sling's capacity.
 
 Prefer a quick recap? [Watch the Lesson 12 Short on YouTube](https://www.youtube.com/watch?v=fbCn_jLusqg).
 
