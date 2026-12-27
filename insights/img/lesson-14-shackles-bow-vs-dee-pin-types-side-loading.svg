@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Lesson 14: Shackles — bow vs dee, pin types and side loading. Dee shackle for one straight in-line pull; bow shackle takes several sling eyes. Screw pin fully home for temporary lifts; bolt, nut and cotter safety pin for long-term or rotating loads. Side loading of bow shackles: 0 degrees 100 percent, 45 degrees 70 percent, 90 degrees 50 percent. 8.5 t bow shackle at 45 degrees is 5.95 t, at 90 degrees 4.25 t.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#08261f"/>
+    <stop offset="55%" stop-color="#071a22"/>
+    <stop offset="100%" stop-color="#040814"/>
+  </linearGradient>
+  <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#0e2c33"/>
+    <stop offset="100%" stop-color="#0a1830"/>
+  </linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#e6eef0"/>
+    <stop offset="50%" stop-color="#a9b8bb"/>
+    <stop offset="100%" stop-color="#5f6d72"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1fd18a" stroke-opacity="0.09" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="20" y="20" width="1160" height="590" rx="20" fill="none" stroke="#1fd18a" stroke-opacity="0.40" stroke-width="2"/>
+
+<rect x="52" y="42" width="430" height="36" rx="18" fill="#0b2a2a" stroke="#1fd18a" stroke-width="1.5"/>
+<text x="267" y="65" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#7df0b8" text-anchor="middle" letter-spacing="1.5">LESSON 14 / 66  ·  MODULE 2: ACCESSORIES</text>
+<text x="52" y="132" font-family="DejaVu Sans, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">Shackles: Bow vs Dee &amp; Side Loading</text>
+<text x="52" y="168" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffc740">Markings  ·  Bow vs dee  ·  Pin types  ·  Side loading</text>
+<text x="1148" y="70" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffc740" text-anchor="end">JMR Lifting Solutions</text>
+<text x="1148" y="94" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#a9d8c8" text-anchor="end">Free A–Z Lifting &amp; Rigging Course</text>
+
+<g font-family="DejaVu Sans, Arial, sans-serif" text-anchor="middle">
+<!-- 1 markings -->
+<rect x="52" y="192" width="262" height="290" rx="16" fill="url(#card)" stroke="#7df0b8" stroke-opacity="0.6" stroke-width="2"/>
+<path d="M140 300 L140 262 C140 222 226 222 226 262 L226 300" fill="none" stroke="url(#steel)" stroke-width="14" stroke-linecap="round"/>
+<rect x="128" y="294" width="110" height="14" rx="6" fill="#d5dee0"/>
+<rect x="118" y="288" width="16" height="26" rx="4" fill="#e6eef0"/>
+<text x="183" y="262" font-size="12" font-weight="800" fill="#0a1830">WLL 8.5 T</text>
+<text x="183" y="350" font-size="19" font-weight="800" fill="#ffffff">1 · Markings</text>
+<text x="183" y="376" font-size="14" font-weight="700" fill="#7df0b8">WLL · size · grade</text>
+<text x="183" y="400" font-size="14" fill="#e2e8f0">Maker · code · often CE</text>
+<text x="183" y="440" font-size="14" font-weight="700" fill="#ff6b62">Unreadable? Out of service</text>
+
+<!-- 2 bow vs dee -->
+<rect x="330" y="192" width="262" height="290" rx="16" fill="url(#card)" stroke="#5fe6e6" stroke-opacity="0.6" stroke-width="2"/>
+<path d="M372 300 L372 246 C372 226 404 226 404 246 L404 300" fill="none" stroke="url(#steel)" stroke-width="11" stroke-linecap="round"/>
+<rect x="364" y="296" width="48" height="10" rx="5" fill="#d5dee0"/>
+<path d="M470 300 L470 262 C470 214 556 214 556 262 L556 300" fill="none" stroke="url(#steel)" stroke-width="11" stroke-linecap="round"/>
+<rect x="462" y="296" width="102" height="10" rx="5" fill="#d5dee0"/>
+<text x="388" y="326" font-size="13" font-weight="800" fill="#5fe6e6">DEE</text>
+<text x="513" y="326" font-size="13" font-weight="800" fill="#7df0b8">BOW</text>
+<text x="461" y="356" font-size="19" font-weight="800" fill="#ffffff">2 · Bow vs dee</text>
+<text x="461" y="382" font-size="14" font-weight="700" fill="#5fe6e6">Dee: one in-line pull</text>
+<text x="461" y="406" font-size="14" fill="#e2e8f0">Bow: several sling eyes</text>
+<text x="461" y="440" font-size="13" fill="#a9d8c8">Eyes in the bow · pin in hook</text>
+
+<!-- 3 pins -->
+<rect x="608" y="192" width="262" height="290" rx="16" fill="url(#card)" stroke="#ffc740" stroke-opacity="0.6" stroke-width="2"/>
+<rect x="650" y="236" width="120" height="16" rx="7" fill="#d5dee0"/>
+<rect x="636" y="228" width="18" height="32" rx="4" fill="#e6eef0"/>
+<rect x="770" y="232" width="46" height="24" rx="4" fill="#cfd8da"/>
+<circle cx="800" cy="244" r="4" fill="#5fe6e6"/>
+<text x="739" y="286" font-size="13" font-weight="700" fill="#ffc740">Bolt + nut + cotter</text>
+<text x="739" y="340" font-size="19" font-weight="800" fill="#ffffff">3 · Pin types</text>
+<text x="739" y="368" font-size="14" font-weight="700" fill="#7df0b8">Screw pin fully home</text>
+<text x="739" y="392" font-size="14" fill="#e2e8f0">Do not back it off</text>
+<text x="739" y="432" font-size="13" fill="#a9d8c8">Never an ordinary bolt</text>
+
+<!-- 4 side loading -->
+<rect x="886" y="192" width="262" height="290" rx="16" fill="url(#card)" stroke="#a8f23f" stroke-opacity="0.65" stroke-width="2"/>
+<path d="M972 306 L972 270 C972 228 1062 228 1062 270 L1062 306" fill="none" stroke="url(#steel)" stroke-width="12" stroke-linecap="round"/>
+<rect x="962" y="302" width="110" height="12" rx="6" fill="#d5dee0"/>
+<path d="M1017 236 L1017 206" stroke="#7df0b8" stroke-width="4"/>
+<path d="M1017 236 L1070 214" stroke="#ffc740" stroke-width="4"/>
+<path d="M1017 236 L1096 236" stroke="#ff6b62" stroke-width="4"/>
+<text x="1017" y="340" font-size="19" font-weight="800" fill="#ffffff">4 · Side loading</text>
+<text x="1017" y="368" font-size="15" font-weight="800" fill="#7df0b8">0° 100% · 45° 70%</text>
+<text x="1017" y="394" font-size="15" font-weight="800" fill="#ff8a80">90° 50%</text>
+<text x="1017" y="424" font-size="14" font-weight="700" fill="#ffc740">8.5 × 0.70 = 5.95 t</text>
+<text x="1017" y="448" font-size="14" font-weight="700" fill="#ffffff">8.5 × 0.50 = 4.25 t</text>
+</g>
+
+<rect x="52" y="500" width="1096" height="76" rx="14" fill="#0b1c3a" stroke="#1fd18a" stroke-opacity="0.5" stroke-width="1.5"/>
+<text x="74" y="530" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="800" fill="#ff8a80" letter-spacing="1">COMMON MISTAKE — REPLACING A LOST SHACKLE PIN WITH AN ORDINARY BOLT.</text>
+<g font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="800" text-anchor="middle">
+  <rect x="74" y="540" width="520" height="26" rx="6" fill="#1f6b3a"/><text x="334" y="559" fill="#ffffff">Use only the manufacturer's pin</text>
+  <rect x="610" y="540" width="516" height="26" rx="6" fill="#9e2a2f"/><text x="868" y="559" fill="#ffffff">Or take the shackle out of service</text>
+</g>
+<text x="1148" y="600" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#a9d8c8" text-anchor="end">jmrlifting.com</text>
+</svg>

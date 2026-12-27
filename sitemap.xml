@@ -93,9 +93,15 @@
   <!-- insights:start -->
   <url>
     <loc>https://jmrlifting.com/insights/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jmrlifting.com/insights/lesson-14-shackles-bow-vs-dee-pin-types-side-loading/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://jmrlifting.com/insights/lesson-13-sling-capacity-reduction/</loc>

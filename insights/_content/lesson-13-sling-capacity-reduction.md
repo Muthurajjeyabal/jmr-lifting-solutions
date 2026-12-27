@@ -118,7 +118,7 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 ## Next lesson
 
-**Lesson 14: Shackles — bow vs dee, pin types and side loading.**
+**[Lesson 14: Shackles — bow vs dee, pin types and side loading](/insights/lesson-14-shackles-bow-vs-dee-pin-types-side-loading/).**
 
 Prefer a quick recap? [Watch the Lesson 13 Short on YouTube](https://www.youtube.com/watch?v=tx-M4_QY36U).
 
