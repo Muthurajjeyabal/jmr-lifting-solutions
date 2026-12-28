@@ -117,6 +117,6 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 **Lesson 16: Eyebolts and lifting points.**
 
-Prefer a quick recap? Watch the Lesson 15 Short on YouTube: YOUTUBE_LINK_TODO
+Prefer a quick recap? [Watch the Lesson 15 Short on YouTube](https://www.youtube.com/shorts/_yyhA6XTTNU).
 
 > This article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. Always follow your company procedures and lift plan.
