@@ -126,7 +126,7 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 ## Next lesson
 
-**Lesson 15: Hooks and safety latches.**
+**[Lesson 15: Hooks and safety latches](/insights/lesson-15-hooks-and-safety-latches/).**
 
 Prefer a quick recap? [Watch the Lesson 14 Short on YouTube](https://youtube.com/shorts/jcPFVeNTNe8).
 
