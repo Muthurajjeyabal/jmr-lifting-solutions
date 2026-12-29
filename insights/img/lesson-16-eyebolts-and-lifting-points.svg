@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Lesson 16: Eyebolts and lifting points. Collar eyebolt, plain-shank eyebolt and welded pad-eye.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#10251e"/><stop offset="55%" stop-color="#091a23"/><stop offset="100%" stop-color="#040814"/></linearGradient>
+<linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#edf1e9"/><stop offset="45%" stop-color="#aab6aa"/><stop offset="100%" stop-color="#5d6d64"/></linearGradient>
+<linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#c4f56b"/><stop offset="100%" stop-color="#65952b"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#b4f542" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="20" y="20" width="1160" height="590" rx="20" fill="none" stroke="#b4f542" stroke-opacity=".45" stroke-width="2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="52" y="42" width="430" height="36" rx="18" fill="#10291f" stroke="#b4f542" stroke-width="1.5"/>
+<text x="267" y="65" font-size="15" font-weight="700" fill="#d9ffa0" text-anchor="middle" letter-spacing="1.5">LESSON 16 / 66  ·  MODULE 2: ACCESSORIES</text>
+<text x="52" y="132" font-size="46" font-weight="800" fill="#ffffff">Eyebolts and Lifting Points</text>
+<text x="52" y="168" font-size="22" font-weight="700" fill="#ffc740">Fully home  ·  In plane  ·  Check the angle table</text>
+<text x="1148" y="70" font-size="18" font-weight="800" fill="#ffc740" text-anchor="end">JMR Lifting Solutions</text>
+<text x="1148" y="94" font-size="14" fill="#c5dfb0" text-anchor="end">Free A–Z Lifting &amp; Rigging Course</text>
+
+<!-- collar eyebolt -->
+<rect x="133.0" y="370" width="34" height="95" rx="4" fill="url(#steel)"/>
+<path d="M130.0 383 L170.0 375" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M130.0 397 L170.0 389" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M130.0 411 L170.0 403" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M130.0 425 L170.0 417" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M130.0 439 L170.0 431" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M130.0 453 L170.0 445" stroke="#e3e8e4" stroke-width="5"/>
+<circle cx="150" cy="278" r="51" fill="none" stroke="url(#steel)" stroke-width="25"/>
+<rect x="106" y="337" width="88" height="36" rx="5" fill="url(#steel)" stroke="#b4f542" stroke-width="2"/>
+<text x="150" y="361" font-size="15" font-weight="800" fill="#152017" text-anchor="middle">M20</text>
+<text x="150" y="493" font-size="17" font-weight="700" fill="#d9ffa0" text-anchor="middle">Collar eyebolt</text>
+
+<!-- plain eyebolt -->
+<rect x="358.0" y="370" width="34" height="95" rx="4" fill="url(#steel)"/>
+<path d="M355.0 383 L395.0 375" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M355.0 397 L395.0 389" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M355.0 411 L395.0 403" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M355.0 425 L395.0 417" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M355.0 439 L395.0 431" stroke="#e3e8e4" stroke-width="5"/>
+<path d="M355.0 453 L395.0 445" stroke="#e3e8e4" stroke-width="5"/>
+<circle cx="375" cy="298" r="43" fill="none" stroke="url(#steel)" stroke-width="22"/>
+<path d="M358 340 L392 340 L392 374 L358 374Z" fill="url(#steel)"/>
+<path d="M375 235 V195 m-12 15 l12 -15 l12 15" fill="none" stroke="#b4f542" stroke-width="5" stroke-linecap="round"/>
+<text x="375" y="493" font-size="17" font-weight="700" fill="#d9ffa0" text-anchor="middle">Plain: in-line only</text>
+
+<!-- padeye -->
+<path d="M475 446 L505 285 A80 80 0 0 1 665 285 L695 446Z" fill="#526c35"/>
+<path d="M465 450 L495 280 A80 80 0 0 1 655 280 L685 450Z" fill="url(#lime)" stroke="#d9ffa0" stroke-width="2"/>
+<circle cx="575" cy="285" r="51" fill="url(#steel)" stroke="#e3efd5" stroke-width="2"/>
+<circle cx="575" cy="285" r="26" fill="#091a23"/>
+<rect x="450" y="450" width="250" height="17" rx="3" fill="#81918a"/>
+<path d="M463 448 H687" stroke="#d8e2b5" stroke-width="7" stroke-dasharray="5 4"/>
+<text x="575" y="493" font-size="17" font-weight="700" fill="#d9ffa0" text-anchor="middle">Welded pad-eye</text>
+
+<rect x="735" y="210" width="413" height="278" rx="16" fill="#0a1c30" stroke="#b4f542" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="759" y="246" font-size="20" font-weight="800" fill="#ffc740">EXAMPLE: M20 DIN 580</text>
+<text x="759" y="287" font-size="19" fill="#ffffff">1 eyebolt, vertical: <tspan fill="#ffc740" font-weight="700">1.2 t</tspan></text>
+<text x="759" y="323" font-size="19" fill="#ffffff">2 eyebolts at 45° from vertical:</text>
+<text x="759" y="356" font-size="27" font-weight="800" fill="#ffc740">830 kg TOTAL</text>
+<text x="759" y="397" font-size="18" fill="#d9ffa0">Engagement, typical minimum:</text>
+<text x="759" y="426" font-size="18" fill="#ffffff">Steel 20 mm  ·  Aluminium 40 mm</text>
+<text x="759" y="465" font-size="17" fill="#ffffff">Check the manufacturer's table</text>
+
+<rect x="52" y="522" width="1096" height="66" rx="16" fill="#0b1c3a" stroke="#ffc740" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="74" y="550" font-size="16" font-weight="800" fill="#ff8a80">COMMON MISTAKE — EYEBOLT NOT SCREWED FULLY HOME, OR PLAIN EYEBOLT PULLED AT AN ANGLE</text>
+<text x="74" y="574" font-size="15" fill="#d7e6f2">Both bend the shank. Inspect before use and reject bent, damaged, worn or unmarked eyebolts.</text>
+</g>
+</svg>
