@@ -107,6 +107,6 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 **Lesson 17: Master links and multi-leg chain slings.**
 
-Prefer a quick recap? [Watch the Lesson 16 Short on YouTube](YOUTUBE_URL_PLACEHOLDER).
+Prefer a quick recap? [Watch the Lesson 16 Short on YouTube](https://www.youtube.com/shorts/PPiKJzg33S4).
 
 > This article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. Always follow your company procedures and lift plan.
