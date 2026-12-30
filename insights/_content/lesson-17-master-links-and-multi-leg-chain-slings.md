@@ -114,6 +114,6 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 **Lesson 18: Spreader beam vs lifting beam.**
 
-Prefer a quick recap? Watch the Lesson 17 Short on YouTube: YOUTUBE_URL_PLACEHOLDER
+Prefer a quick recap? [Watch the Lesson 17 Short on YouTube](https://youtube.com/shorts/399r7H6aeKU).
 
 > This article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. Always follow your company procedures and lift plan.
