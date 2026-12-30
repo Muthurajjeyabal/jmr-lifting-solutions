@@ -105,7 +105,7 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 ## Next lesson
 
-**Lesson 17: Master links and multi-leg chain slings.**
+**[Lesson 17: Master Links and Multi-Leg Chain Slings](/insights/lesson-17-master-links-and-multi-leg-chain-slings/).**
 
 Prefer a quick recap? [Watch the Lesson 16 Short on YouTube](https://www.youtube.com/shorts/PPiKJzg33S4).
 

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Lesson 17: Master links and multi-leg chain slings. Quadruple master link assembly over a container.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#29102e"/><stop offset="55%" stop-color="#0b1530"/><stop offset="100%" stop-color="#040814"/></linearGradient>
+<linearGradient id="mag" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#ffb0e6"/><stop offset="45%" stop-color="#ff38bc"/><stop offset="100%" stop-color="#a81780"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ff38bc" stroke-opacity=".09"/></pattern>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="630" fill="url(#grid)"/>
+<rect x="20" y="20" width="1160" height="590" rx="20" fill="none" stroke="#ff38bc" stroke-opacity=".5" stroke-width="2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="52" y="65" font-size="17" font-weight="700" fill="#ff8cde" letter-spacing="1.5">LESSON 17 / 66  ·  MODULE 2: ACCESSORIES</text>
+<text x="52" y="119" font-size="44" font-weight="800" fill="#ffffff">Master Links &amp; Multi-Leg Chain Slings</text>
+<text x="1148" y="65" font-size="18" font-weight="800" fill="#ffc740" text-anchor="end">JMR Lifting Solutions</text>
+
+<!-- rear legs -->
+<ellipse cx="224.0" cy="326.0" rx="16" ry="10" transform="rotate(119.7 224.0 326.0)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="211.2" cy="348.4" rx="16" ry="4" transform="rotate(119.7 211.2 348.4)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="198.4" cy="370.8" rx="16" ry="10" transform="rotate(119.7 198.4 370.8)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="185.6" cy="393.2" rx="16" ry="4" transform="rotate(119.7 185.6 393.2)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="172.8" cy="415.6" rx="16" ry="10" transform="rotate(119.7 172.8 415.6)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="160.0" cy="438.0" rx="16" ry="4" transform="rotate(119.7 160.0 438.0)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="460.0" cy="326.0" rx="16" ry="10" transform="rotate(70.3 460.0 326.0)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="468.0" cy="348.4" rx="16" ry="4" transform="rotate(70.3 468.0 348.4)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="476.0" cy="370.8" rx="16" ry="10" transform="rotate(70.3 476.0 370.8)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="484.0" cy="393.2" rx="16" ry="4" transform="rotate(70.3 484.0 393.2)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="492.0" cy="415.6" rx="16" ry="10" transform="rotate(70.3 492.0 415.6)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<ellipse cx="500.0" cy="438.0" rx="16" ry="4" transform="rotate(70.3 500.0 438.0)" fill="none" stroke="#a99baa" stroke-width="7"/>
+<polygon points="160,438 500,438 565,470 100,470" fill="#6d315f" stroke="#ff8cde" stroke-width="1.5"/>
+<rect x="100" y="470" width="465" height="55" fill="#4c2048" stroke="#ff8cde" stroke-width="1.5"/>
+<path d="M120 477V518" stroke="#754067" stroke-width="9"/><path d="M148 477V518" stroke="#754067" stroke-width="9"/><path d="M176 477V518" stroke="#754067" stroke-width="9"/><path d="M204 477V518" stroke="#754067" stroke-width="9"/><path d="M232 477V518" stroke="#754067" stroke-width="9"/><path d="M260 477V518" stroke="#754067" stroke-width="9"/><path d="M288 477V518" stroke="#754067" stroke-width="9"/><path d="M316 477V518" stroke="#754067" stroke-width="9"/><path d="M344 477V518" stroke="#754067" stroke-width="9"/><path d="M372 477V518" stroke="#754067" stroke-width="9"/><path d="M400 477V518" stroke="#754067" stroke-width="9"/><path d="M428 477V518" stroke="#754067" stroke-width="9"/><path d="M456 477V518" stroke="#754067" stroke-width="9"/><path d="M484 477V518" stroke="#754067" stroke-width="9"/><path d="M512 477V518" stroke="#754067" stroke-width="9"/><path d="M540 477V518" stroke="#754067" stroke-width="9"/>
+
+<rect x="232" y="158" width="220" height="111" rx="51" fill="none" stroke="url(#mag)" stroke-width="25"/>
+<rect x="202" y="260" width="65" height="77" rx="31" transform="rotate(20 234 298)" fill="none" stroke="url(#mag)" stroke-width="17"/>
+<rect x="417" y="260" width="65" height="77" rx="31" transform="rotate(-20 449 298)" fill="none" stroke="url(#mag)" stroke-width="17"/>
+<ellipse cx="224.0" cy="333.0" rx="16" ry="10" transform="rotate(129.3 224.0 333.0)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="205.3" cy="355.8" rx="16" ry="4" transform="rotate(129.3 205.3 355.8)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="186.7" cy="378.7" rx="16" ry="10" transform="rotate(129.3 186.7 378.7)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="168.0" cy="401.5" rx="16" ry="4" transform="rotate(129.3 168.0 401.5)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="149.3" cy="424.3" rx="16" ry="10" transform="rotate(129.3 149.3 424.3)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="130.7" cy="447.2" rx="16" ry="4" transform="rotate(129.3 130.7 447.2)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="112.0" cy="470.0" rx="16" ry="10" transform="rotate(129.3 112.0 470.0)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="460.0" cy="333.0" rx="16" ry="10" transform="rotate(56.7 460.0 333.0)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="475.0" cy="355.8" rx="16" ry="4" transform="rotate(56.7 475.0 355.8)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="490.0" cy="378.7" rx="16" ry="10" transform="rotate(56.7 490.0 378.7)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="505.0" cy="401.5" rx="16" ry="4" transform="rotate(56.7 505.0 401.5)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="520.0" cy="424.3" rx="16" ry="10" transform="rotate(56.7 520.0 424.3)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="535.0" cy="447.2" rx="16" ry="4" transform="rotate(56.7 535.0 447.2)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+<ellipse cx="550.0" cy="470.0" rx="16" ry="10" transform="rotate(56.7 550.0 470.0)" fill="none" stroke="#f2eaf0" stroke-width="7"/>
+
+<rect x="650" y="157" width="498" height="367" rx="18" fill="#0a1c30" stroke="#ffc740" stroke-opacity=".65" stroke-width="2"/>
+<text x="677" y="198" font-size="23" font-weight="800" fill="#ffc740">10 mm GRADE 80 · EN 818-4</text>
+<text x="677" y="238" font-size="21" fill="#ffffff">Single straight leg: 3.15 t</text>
+<path d="M677 257H1120" stroke="#ffc740" stroke-opacity=".35"/>
+<text x="677" y="294" font-size="19" fill="#f6d8ed">Angle from vertical</text>
+<text x="958" y="294" font-size="19" fill="#f6d8ed" text-anchor="middle">0–45°</text>
+<text x="1065" y="294" font-size="19" fill="#f6d8ed" text-anchor="middle">45–60°</text>
+<text x="677" y="337" font-size="21" fill="#ffffff">2-leg factor</text>
+<text x="958" y="337" font-size="21" fill="#ffffff" text-anchor="middle">× 1.4</text>
+<text x="1065" y="337" font-size="21" fill="#ffffff" text-anchor="middle">× 1.0</text>
+<text x="677" y="379" font-size="21" fill="#ffffff">3–4-leg factor</text>
+<text x="958" y="379" font-size="21" fill="#ffffff" text-anchor="middle">× 2.1</text>
+<text x="1065" y="379" font-size="21" fill="#ffffff" text-anchor="middle">× 1.5</text>
+<path d="M677 401H1120" stroke="#ffc740" stroke-opacity=".35"/>
+<text x="677" y="445" font-size="23" font-weight="800" fill="#ff8cde">3–4 legs: 6.7 t / 4.75 t</text>
+<text x="677" y="491" font-size="19" fill="#ffffff">Rigid load? Check with only 2 legs carrying.</text>
+
+<rect x="52" y="544" width="1096" height="47" rx="13" fill="#0b1c3a" stroke="#ffc740" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="600" y="575" font-size="21" font-weight="800" fill="#ffffff" text-anchor="middle">4 legs ≠ 4 × capacity  ·  Maximum 60° from vertical (120° included)</text>
+</g>
+</svg>
