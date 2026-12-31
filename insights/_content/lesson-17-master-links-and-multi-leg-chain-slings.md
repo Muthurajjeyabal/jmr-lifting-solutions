@@ -112,7 +112,7 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 ## Next lesson
 
-**Lesson 18: Spreader beam vs lifting beam.**
+**[Lesson 18: Spreader Beam vs Lifting Beam](/insights/lesson-18-spreader-beam-vs-lifting-beam/).**
 
 Prefer a quick recap? [Watch the Lesson 17 Short on YouTube](https://youtube.com/shorts/399r7H6aeKU).
 
