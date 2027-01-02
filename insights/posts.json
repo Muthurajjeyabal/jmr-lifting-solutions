@@ -27,6 +27,30 @@
  ],
  "posts": [
   {
+   "slug": "lesson-19-pre-use-inspection",
+   "title": "Lesson 19: Pre-Use Inspection",
+   "url": "/insights/lesson-19-pre-use-inspection/",
+   "date": "2027-01-02",
+   "category": "Rigging & Lifting Equipment",
+   "category_slug": "rigging-lifting-equipment",
+   "type": "technical",
+   "excerpt": "Lesson 19 of 66 in the JMR A–Z Lifting & Rigging course. Learn who inspects lifting accessories, what to check before every use, and how to quarantine damaged gear.",
+   "image": "/insights/img/lesson-19-pre-use-inspection.svg",
+   "tags": [
+    "pre-use inspection",
+    "sling inspection",
+    "LOLER",
+    "thorough examination",
+    "shackles",
+    "hooks",
+    "lifting accessories",
+    "lifting course",
+    "lesson 19"
+   ],
+   "read_min": 4,
+   "text": "lesson 19 of 66 in the jmr a–z lifting & rigging course. module 2: lifting accessories. ← previous lesson: lesson 18: spreader beam vs lifting beam never lift with an unchecked sling. a pre use inspection finds damage before the load leaves the ground. it applies to every sling type from lesson 10, and to the shackles and hooks covered in lesson 14 and lesson 15. 1. who inspects the equipment? the competent, trained user checks each accessory before every use . work in good light, with the equipment unloaded and laid out safely. wear suitable gloves and never run a bare hand along wire rope, because broken wires can cut you. a thorough examination is a separate, detailed examination by a competent person. under uk loler, lifting accessories exposed to conditions causing deterioration normally need one at least every 6 months , or according to a written examination scheme. follow your company's requirements and local regulations, which may call for additional examinations after exceptional events. neither check replaces the other. 2. identification and examination status check that the id tag or marking is present and legible. read the wll for the planned hitch and configuration, and confirm it suits the lift plan. match the serial number to the examination report and confirm the examination is in date. if your site uses colour codes, check for the current colour. colour codes are site specific and do not replace the other checks. if the tag is missing or unreadable, do not use the sling . you cannot confirm its identity or capacity. 3. inspect each accessory end to end inspect both sides, including eyes, end fittings and areas that contact the load. item look for why it matters wire rope broken wires, kinks, birdcaging, corrosion; damaged ferrules and eyes broken or corroded wires and distorted strands reduce strength chain stretched, bent or twisted links; nicks, gouges, cracks and wear nicks can start cracks; stretched links may indicate overload webbing cuts, abrasions, burns, chemical damage and broken stitching fibres and sewn eyes carry the load round sling cuts, burns or other damage to the outer cover; exposed core yarns the cover protects the load bearing core shackles bent or cracked body, damaged threads, wrong or loose pin a loose pin could let the load disconnect hooks cracks, wear, twisting, widened throat, damaged or missing latch deformation can indicate overload; the latch helps retain the sling practical examples: a wire rope sling with strands that have opened into a cage must come out of service. a webbing sling that looks clean in the middle may still have damaged stitching at an eye, so check the full length. fit only the pin specified for that shackle, never an ordinary bolt, and make sure it is fully secured. check that the hook latch closes by itself and stays closed. common mistake to avoid \"it was fine yesterday.\" a sling can be cut on a sharp edge during a single lift, or corroded and damaged while stored on the deck. a previous check, or a valid examination report, does not tell you the sling's condition now. what to do if you find a defect 1. stop. do not use damaged equipment, or anything you are unsure about. 2. attach a clear \"do not use\" tag. 3. move it to the designated quarantine area, away from serviceable gear. 4. report it to your supervisor and follow your company's reporting process. only return it to service when an authorised competent person has approved it under your company procedure. users must not improvise repairs. pre use checklist [ ] id, wll and examination status confirmed for the planned lift. [ ] slings checked along their full length, on both sides. [ ] shackle bodies and pins checked; pins secured. [ ] hooks checked; safety latches working. [ ] defective or doubtful gear tagged out, quarantined and reported. quick quiz 1. who carries out the pre use inspection, and when? 2. what is the normal loler interval for thorough examination of lifting accessories? 3. the examination report is in date, but the sling tag is missing. can you use the sling? 4. what should you do with a damaged sling? answers 1. the competent, trained user , before every use. 2. at least every 6 months , unless a written examination scheme applies. 3. no. without a readable tag, you cannot confirm its identity or capacity. 4. stop using it, tag it out, move it to quarantine and report it to your supervisor. tools: jmr lifting calculator on google play and jmr liftpro. next lesson lesson 20: rejection / discard criteria for each sling type. you will learn the discard limits for wire rope, chain, webbing slings and round slings. prefer a quick recap? watch the lesson 19 short on youtube: https://www.youtube.com/watch?v=dtlonwbepy8 this article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. always follow your company procedures and lift plan."
+  },
+  {
    "slug": "lesson-18-spreader-beam-vs-lifting-beam",
    "title": "Lesson 18: Spreader Beam vs Lifting Beam",
    "url": "/insights/lesson-18-spreader-beam-vs-lifting-beam/",
