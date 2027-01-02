@@ -107,7 +107,7 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 ## Next lesson
 
-**Lesson 19: Pre-use inspection.** You will learn what to check on lifting accessories before every lift.
+**[Lesson 19: Pre-Use Inspection](/insights/lesson-19-pre-use-inspection/).** You will learn what to check on lifting accessories before every lift.
 
 Prefer a quick recap? Watch the Lesson 18 Short on YouTube: [https://youtube.com/shorts/zmyFnGGXO0o](https://youtube.com/shorts/zmyFnGGXO0o)
 
