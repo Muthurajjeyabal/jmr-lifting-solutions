@@ -96,6 +96,6 @@ Tools: [JMR Lifting Calculator on Google Play](https://play.google.com/store/app
 
 **Lesson 20: Rejection / discard criteria for each sling type.** You will learn the discard limits for wire rope, chain, webbing slings and round slings.
 
-Prefer a quick recap? Watch the Lesson 19 Short on YouTube: YOUTUBE_LINK_PENDING
+Prefer a quick recap? Watch the Lesson 19 Short on YouTube: [https://www.youtube.com/watch?v=dTLonwBEPY8](https://www.youtube.com/watch?v=dTLonwBEPY8)
 
 > This article is general educational guidance and is not a substitute for your company procedures, the lift plan, applicable regulations or the advice of a competent person. Always follow your company procedures and lift plan.
